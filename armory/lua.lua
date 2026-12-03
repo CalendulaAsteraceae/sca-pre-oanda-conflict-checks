@@ -3933,7 +3933,7 @@ return {
 				['name'] = "Azai Momo",
 				['blazon'] = "Per fess vert and checky argent and sable, a snake contourny and a winged cat rampant argent",
 				['field'] = {'fesswise'},
-				['primary_number'] = {1},
+				['primary_number'] = {2},
 				['primary_charge'] = {'REPTILE-SNAKE', 'CAT', 'MONSTER9WINGED'}
 			},
 			{
