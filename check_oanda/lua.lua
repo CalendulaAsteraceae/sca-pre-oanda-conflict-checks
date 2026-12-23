@@ -579,7 +579,7 @@ function p.potential_conflicts(args)
     end
 
     local conflicts = {}
-    local grouped_armory = p.grouped_armory()
+    local grouped_armory = p.grouped_armory(args)
     for field, fa in pairs(grouped_armory) do
         for n, na in pairs(fa) do
             for charge, ca in pairs(na) do
