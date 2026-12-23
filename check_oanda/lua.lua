@@ -457,7 +457,10 @@ function p.process_oanda(args)
             if record_field_divisions["division"] then
                 for division, tinctures in pairs(record_field_divisions) do
                     if division ~= "division" then
-                        local division_tinctures = tinctures
+                        local division_tinctures = {}
+                        for j, tincture in ipairs(tinctures) do
+                            table.insert(division_tinctures, tincture)
+                        end
                         for j, tincture in ipairs(record_field_divisions["division"]) do
                             table.insert(division_tinctures, tincture)
                         end
