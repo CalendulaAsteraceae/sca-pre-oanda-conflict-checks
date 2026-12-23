@@ -293,7 +293,7 @@ function item_tinctures(heading)
                     table.insert(tinctures, {["tincture"] = tincture, ["divided"] = false})
                     table.insert(tinctures, {["tincture"] = tincture, ["divided"] = true})
                 end
-            elseif
+            else
                 table.insert(tinctures, {["tincture"] = tincture, ["divided"] = false})
             end
         end
