@@ -127,6 +127,13 @@ check_oanda.write_processed_oanda()
 7. `\w"[^,\[\]]`
 8. `[^\\]",[^\n]`
 
+### Printing potential conflicts
+
+```
+require("global_def.lua")
+p.print_potential_conflicts({["letter_date"] = {["year"] = 2026, ["month"] = 8}})
+```
+
 ### O&A Notice
 NOTICE:
 
