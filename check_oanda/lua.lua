@@ -649,7 +649,7 @@ function p.potential_conflicts(args)
                                     table.insert(conflicts[field][n][charge], letter_items[j])
                                 end
                             end
-                            for i, record in ipairs(other_items) do
+                            for j, record in ipairs(other_items) do
                                 if points_of_difference(letter_items[i]["armory"], record["armory"]) < dcs_to_clear_conflict then
                                     table.insert(conflicts[field][n][charge], letter_items[i])
                                     table.insert(conflicts[field][n][charge], record)
