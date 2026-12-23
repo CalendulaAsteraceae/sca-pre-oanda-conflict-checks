@@ -139,7 +139,7 @@ check_oanda.write_processed_oanda()
 
 ```
 require("global_def.lua")
-p.print_potential_conflicts({["letter_date"] = {["year"] = 2026, ["month"] = 8}})
+check_oanda.print_potential_conflicts({["letter_date"] = {["year"] = 2026, ["month"] = 8}})
 ```
 
 ### O&A Notice
