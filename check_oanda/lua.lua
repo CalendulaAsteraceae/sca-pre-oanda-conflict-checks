@@ -16,21 +16,32 @@ local function date_leq(date1, date2)
     return date1["month"] <= date2["month"]
 end
 
-local function remove_duplicates(array)
-    if not array or type(array) ~= "table" then
-        return array
+local function remove_duplicates(list)
+    if not list or type(list) ~= "table" then
+        return list
     end
-    local deduped_array = {}
+    local deduped_list = {}
     local exists = {}
-    for i, v in ipairs(array) do
+    for i, v in ipairs(list) do
         if type(v) == 'number' and v ~= v then
-            table.insert(deduped_array, v)
+            table.insert(deduped_list, v)
         elseif not exists[v] then
-            table.insert(deduped_array, v)
+            table.insert(deduped_list, v)
             exists[v] = true
         end
     end
-    return deduped_array
+    return deduped_list
+end
+
+local function lists_share_elements(list1, list2)
+    for k1, v1 in ipairs(list1) do
+        for k2, v2 in ipairs(list2) do
+            if v1 == v2 then
+                return true
+            end
+        end
+    end
+    return false
 end
 
 local max_charge_count = 4
@@ -531,14 +542,14 @@ function p.grouped_armory(args)
     local grouped_armory = {}
     for i, record in ipairs(processed_oanda) do
         if not args["min_date"] or date_leq(args["min_date"], record["date"]) ~= false then
-            local record_field_divisions = record["field_divisions"] and #(record["field_divisions"]) > 0 and record["field_divisions"] or {"NO"}
+            local record_field_divisions = record["armory"]["field_divisions"] and #(record["armory"]["field_divisions"]) > 0 and record["armory"]["field_divisions"] or {"NO"}
             for j, field in ipairs(record_field_divisions) do
                 grouped_armory[field] = grouped_armory[field] or {}
-                local primary_numbers = record["primary_numbers"] and #(record["primary_numbers"]) > 0 and record["primary_numbers"] or default_primary_numbers
+                local primary_numbers = record["armory"]["primary_numbers"] and #(record["armory"]["primary_numbers"]) > 0 and record["armory"]["primary_numbers"] or default_primary_numbers
                 for k, num in ipairs(primary_numbers) do
                     local n = math.min(num, max_charge_count)
                     grouped_armory[field][n] = grouped_armory[field][n] or {}
-                    local primary_charges = record["primary_charges"] and #(record["primary_charges"]) > 0 and record["primary_charges"] or {"UNKNOWN"}
+                    local primary_charges = record["armory"]["primary_charges"] and #(record["armory"]["primary_charges"]) > 0 and record["armory"]["primary_charges"] or {"UNKNOWN"}
                     for l, charge in ipairs(primary_charges) do
                         grouped_armory[field][n][charge] = grouped_armory[field][n][charge] or {}
                         table.insert(
@@ -584,6 +595,10 @@ function p.grouped_armory(args)
     return grouped_armory
 end
 
+local function points_of_difference(record1, record2)
+    --
+end
+
 function p.potential_conflicts(args)
     args = args or {}
 
@@ -617,7 +632,15 @@ function p.potential_conflicts(args)
                     if #letter_items > 0 then
                         conflicts[field] = conflicts[field] or {}
                         conflicts[field][n] = conflicts[field][n] or {}
-                        conflicts[field][n][charge] = ca
+                        conflicts[field][n][charge] = {}
+                        for i = 1, #letter_items do
+                            for j = i + 1, #letter_items do
+                                --
+                            end
+                            for i, record in ipairs(other_items) do
+                                --
+                            end
+                        end
                     end
                 end
             end
