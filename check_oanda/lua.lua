@@ -545,7 +545,7 @@ function p.grouped_armory(args)
     -- create grouped armory table
     local grouped_armory = {}
     for i, record in ipairs(processed_oanda) do
-        if not args["min_date"] or date_leq(args["min_date"], record["date"]) ~= false then
+        if date_leq(args["min_date"], record["date"]) ~= false and date_leq(record["date"], args["letter_date"]) ~= false then
             local record_field_divisions = record["armory"]["field_divisions"] and #(record["armory"]["field_divisions"]) > 0 and record["armory"]["field_divisions"] or {"NO"}
             for j, field in ipairs(record_field_divisions) do
                 grouped_armory[field] = grouped_armory[field] or {}
@@ -610,7 +610,7 @@ end
 
 function p.potential_conflicts(args)
     args = args or {}
-    
+
     args["letter_date"] = args["letter_date"] and args["letter_date"]["year"] and args["letter_date"]["month"] and args["letter_date"]
     args["min_date"] = args["min_date"] and args["min_date"]["year"] and args["min_date"]["month"] and args["min_date"]
     if not args["min_date"] and args["letter_date"] then
