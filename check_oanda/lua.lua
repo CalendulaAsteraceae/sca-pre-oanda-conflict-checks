@@ -33,7 +33,10 @@ local function remove_duplicates(list)
     return deduped_list
 end
 
-local function lists_share_elements(list1, list2)
+local function lists_overlap(list1, list2)
+    if list1 == list2 then
+        return true
+    end
     for k1, v1 in ipairs(list1) do
         for k2, v2 in ipairs(list2) do
             if v1 == v2 then
@@ -46,6 +49,7 @@ end
 
 local max_charge_count = 4
 local default_primary_numbers = {0, 1, 2, 3, 4}
+local dcs_to_clear_conflict = 2
 
 local kindgom_lookup = {
     ["A"] = "Atenveldt",
@@ -596,7 +600,12 @@ function p.grouped_armory(args)
 end
 
 local function points_of_difference(record1, record2)
-    --
+    local shared_field_tinctures = lists_overlap(record1["field_tinctures"], record2["field_tinctures"]) and 0 or 1
+    local shared_primary_tinctures = lists_overlap(record1["primary_tinctures"], record2["primary_tinctures"]) and 0 or 1
+    local shared_secondary_tinctures = lists_overlap(record1["secondary_tinctures"], record2["secondary_tinctures"]) and 0 or 1
+    local shared_tertiary_tinctures = lists_overlap(record1["tertiary_tinctures"], record2["tertiary_tinctures"]) and 0 or 1
+    local shared_overall_tinctures = lists_overlap(record1["overall_tinctures"], record2["overall_tinctures"]) and 0 or 1
+    return shared_field_tinctures + shared_primary_tinctures + shared_secondary_tinctures + shared_tertiary_tinctures + shared_overall_tinctures
 end
 
 function p.potential_conflicts(args)
@@ -635,11 +644,18 @@ function p.potential_conflicts(args)
                         conflicts[field][n][charge] = {}
                         for i = 1, #letter_items do
                             for j = i + 1, #letter_items do
-                                --
+                                if points_of_difference(letter_items[i]["armory"], letter_items[j]["armory"]) < dcs_to_clear_conflict then
+                                    table.insert(conflicts[field][n][charge], letter_items[i])
+                                    table.insert(conflicts[field][n][charge], letter_items[j])
+                                end
                             end
                             for i, record in ipairs(other_items) do
-                                --
+                                if points_of_difference(letter_items[i]["armory"], record["armory"]) < dcs_to_clear_conflict then
+                                    table.insert(conflicts[field][n][charge], letter_items[i])
+                                    table.insert(conflicts[field][n][charge], record)
+                                end
                             end
+                            conflicts[field][n][charge] = remove_duplicates(conflicts[field][n][charge])
                         end
                     end
                 end
