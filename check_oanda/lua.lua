@@ -591,8 +591,8 @@ function p.potential_conflicts(args)
     args["min_date"] = args["min_date"] and args["min_date"]["year"] and args["min_date"]["month"] and args["min_date"]
     if not args["min_date"] and args["letter_date"] then
         args["min_date"] = {
-            ["year"] = (letter_date["month"] > 6 and letter_date["year"]) or letter_date["year"] - 1,
-            ["month"] = (letter_date["month"] > 6 and letter_date["month"] - 6) or letter_date["month"] + 6
+            ["year"] = (args["letter_date"]["month"] > 6 and args["letter_date"]["year"]) or args["letter_date"]["year"] - 1,
+            ["month"] = (args["letter_date"]["month"] > 6 and args["letter_date"]["month"] - 6) or args["letter_date"]["month"] + 6
         }
     end
 
