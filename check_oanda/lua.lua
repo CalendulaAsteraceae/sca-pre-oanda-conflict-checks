@@ -512,20 +512,22 @@ function p.grouped_armory(args)
     -- create grouped armory table
     local grouped_armory = {}
     for i, record in ipairs(processed_oanda) do
-        local record_field_divisions = record["field_divisions"] and #(record["field_divisions"]) > 0 and record["field_divisions"] or {"NO"}
-        for j, field in ipairs(record_field_divisions) do
-            grouped_armory[field] = grouped_armory[field] or {}
-            local primary_numbers = record["primary_numbers"] and #(record["primary_numbers"]) > 0 and record["primary_numbers"] or default_primary_numbers
-            for k, num in ipairs(primary_numbers) do
-                local n = math.min(num, max_charge_count)
-                grouped_armory[field][n] = grouped_armory[field][n] or {}
-                local primary_charges = record["primary_charges"] and #(record["primary_charges"]) > 0 and record["primary_charges"] or {"UNKNOWN"}
-                for l, charge in ipairs(primary_charges) do
-                    grouped_armory[field][n][charge] = grouped_armory[field][n][charge] or {}
-                    table.insert(
-                        grouped_armory[field][n][charge],
-                        record
-                    )
+        if not args["min_date"] or date_leq(args["min_date"], record["date"]) ~= false then
+            local record_field_divisions = record["field_divisions"] and #(record["field_divisions"]) > 0 and record["field_divisions"] or {"NO"}
+            for j, field in ipairs(record_field_divisions) do
+                grouped_armory[field] = grouped_armory[field] or {}
+                local primary_numbers = record["primary_numbers"] and #(record["primary_numbers"]) > 0 and record["primary_numbers"] or default_primary_numbers
+                for k, num in ipairs(primary_numbers) do
+                    local n = math.min(num, max_charge_count)
+                    grouped_armory[field][n] = grouped_armory[field][n] or {}
+                    local primary_charges = record["primary_charges"] and #(record["primary_charges"]) > 0 and record["primary_charges"] or {"UNKNOWN"}
+                    for l, charge in ipairs(primary_charges) do
+                        grouped_armory[field][n][charge] = grouped_armory[field][n][charge] or {}
+                        table.insert(
+                            grouped_armory[field][n][charge],
+                            record
+                        )
+                    end
                 end
             end
         end
@@ -566,7 +568,15 @@ end
 
 function p.potential_conflicts(args)
     args = args or {}
-    local letter_date = args["letter_date"] and args["letter_date"]["year"] and args["letter_date"]["month"] and args["letter_date"]
+
+    args["letter_date"] = args["letter_date"] and args["letter_date"]["year"] and args["letter_date"]["month"] and args["letter_date"]
+    args["min_date"] = args["min_date"] and args["min_date"]["year"] and args["min_date"]["month"] and args["min_date"]
+    if not args["min_date"] and args["letter_date"] then
+        args["min_date"] = {
+            ["year"] = (letter_date["month"] > 6 and letter_date["year"]) or letter_date["year"] - 1,
+            ["month"] = (letter_date["month"] > 6 and letter_date["month"] - 6) or letter_date["month"] + 6
+        }
+    end
 
     local conflicts = {}
     local grouped_armory = p.grouped_armory()
@@ -576,16 +586,16 @@ function p.potential_conflicts(args)
                 if #ca > 1 then
                     local letter_items = {}
                     local other_items = {}
-                    if letter_date then
+                    if args["letter_date"] then
                         for i, record in ipairs(ca) do
-                            if record["date"] and record["date"]["year"] == letter_date["year"] and record["date"]["month"] == letter_date["month"] then
+                            if record["date"] and record["date"]["year"] == args["letter_date"]["year"] and record["date"]["month"] == args["letter_date"]["month"] then
                                 table.insert(letter_items, record)
                             else
                                 table.insert(other_items, record)
                             end
                         end
                     end
-                    -- TODO: check letter items for conflicts with field tincture and charge tincture, only include items which have conflicts with a letter item
+                    -- TODO: check letter items for conflicts with field tincture and primary charge tincture, only include items which have conflicts with a letter item
                     if #letter_items > 0 then
                         conflicts[field] = conflicts[field] or {}
                         conflicts[field][n] = conflicts[field][n] or {}
