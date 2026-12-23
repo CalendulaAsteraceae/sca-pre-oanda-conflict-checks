@@ -109,7 +109,7 @@ check_oanda.print_potential_conflicts({["letter_date"] = {["year"] = 2026, ["mon
    1. `\["datekingdom"\] = "(200\d)(\d\d)(\w)"` to `["date"] = {["year"] = $1, ["month"] = $2}, ["kingdom"] = "$3"`
 9. `(\["blazon"\] = ".*)"(.*)"(.*", \["notes"\] = )` to `$1\"$2\"$3`
 10. `(\["blazon"\] = "[^\\]*)"([^\\]*", \["notes"\] = )` to `$1\"$2`
-11. `\w"[^,\}\]]`
+11. `\w"[^,\]].*"`
 
 ### Processing the O&A
 
