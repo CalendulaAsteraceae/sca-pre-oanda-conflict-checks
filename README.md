@@ -94,6 +94,13 @@ require("global_def.lua")
 check_oanda.print_potential_conflicts({["letter_date"] = {["year"] = 2026, ["month"] = 5}})
 ```
 
+### Formatting the in-progress items from OSCAR
+
+1. `\n[^\n\t]*\t[^\n\t]*\t[^\n\tAaBbDdGgGgSs]+[\n]*\t[^\n]*(\n)` to `$1`
+2. `(\n)[^\n\t]*\t[^\n\t]*\t(AN|BN|N)\t[^\n]*\n` to `$1`
+3. Letter dates
+   1. `999912(\w\t[^\n]+\(NOT REGISTERED 2026-12-\d+ LOI\))` to `202703$1`
+
 ### Formatting the O&A
 
 1. `\n[^\n\t]*\t[^\n\t]*\t[^\n\tAaBbDdGgGgSs]+[\n]*\t[^\n]*(\n)` to `$1`
