@@ -143,7 +143,7 @@ Disclaimer:  The database is supplied without any warranty, stated or implied.  
 
 For further information, or to request corrections, please write to:
 
-> SCA Inc. - Morsulus Herald
+> SCA Inc. - Morsulus Herald<br>
 > c/o Michael Houghton
 > 9219 Greenwood Lane
 > Lanham, MD 20706
@@ -154,4 +154,5 @@ For further information, or to request corrections, please write to:
 END OF NOTICE.
 
 Version control:  LoARs thru 202608
+
 Last update:  261125 by Morsulus
