@@ -347,8 +347,8 @@ function p.process_oanda(args)
                         table.insert(record_field_divisions, division)
                     end
 
-                    if field_lookup["item_code"]["tincture"] then
-                        for i, tincture in ipairs(field_lookup["item_code"]["tincture"]) do
+                    if field_lookup[item_code]["tincture"] then
+                        for i, tincture in ipairs(field_lookup[item_code]["tincture"]) do
                             for k, division in ipairs(divisions) do
                                 record_field_tinctures[division] = record_field_tinctures[division] or {}
                                 table.insert(record_field_tinctures[division], tincture)
