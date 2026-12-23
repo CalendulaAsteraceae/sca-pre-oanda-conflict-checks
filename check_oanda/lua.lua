@@ -287,6 +287,17 @@ function item_tinctures(heading)
     return remove_duplicates(tinctures)
 end
 
+local function charge_group_info(heading)
+    local info = {
+        ["primary"] = string.match(heading, ":(spn?a):") or string.match(heading, ":(spn?a)$") or string.match(heading, ":(g%d*pn?a):") or string.match(heading, ":(g%d*pn?a)$") or string.match(heading, ":(primary):") or string.match(heading, ":(primary)$") or string.match(heading, ":(%w+ primary):") or string.match(heading, ":(%w+ primary)$"),
+        ["secondary"] = string.match(heading, ":(second):") or string.match(heading, ":(second)$") or string.match(heading, ":(held):") or string.match(heading, ":(held)$") or string.match(heading, ":(maintained):") or string.match(heading, ":(maintained)$") or string.match(heading, ":(sustained):") or string.match(heading, ":(sustained)$") or string.match(heading, ":(seme on field):") or string.match(heading, ":(seme on field)$"),
+        ["tertiary"] = string.match(heading, ":(tertiary):") or string.match(heading, ":(tertiary)$"),
+        ["overall"] = string.match(heading, ":(debruising):") or string.match(heading, ":(debruising)$") or string.match(heading, ":(overall):") or string.match(heading, ":(overall)$")
+    }
+    info["known"] = info["primary"] ~= nil or info["secondary"] ~= nil or info["tertiary"] ~= nil or info["overall"] ~= nil
+    return info
+end
+
 function p.process_oanda(args)
     args = args or {}
 
@@ -295,9 +306,19 @@ function p.process_oanda(args)
         if record["armory"] and #(record["armory"]) > 0 then
             local record_field_divisions = {}
             local record_field_tinctures = {}
-            local record_primary_charges = {}
+            local record_charges = {
+                ["primary"] = {},
+                ["secondary"] = {},
+                ["tertiary"] = {},
+                ["overall"] = {}
+            }
+            local record_tinctures = {
+                ["primary"] = {},
+                ["secondary"] = {},
+                ["tertiary"] = {},
+                ["overall"] = {}
+            }
             local record_primary_numbers = {}
-            local record_primary_tinctures = {}
             
             for j, heading in ipairs(record["armory"]) do
                 local item_code = string.match(heading, "^([^:]+):")
@@ -337,23 +358,30 @@ function p.process_oanda(args)
                 elseif arrangement_lookup[item_code] then
                     --
                 else
-                    local primary_info = string.match(heading, ":(spn?a):") or string.match(heading, ":(spn?a)$") or string.match(heading, ":(g%d*pn?a):") or string.match(heading, ":(g%d*pn?a)$") or string.match(heading, ":(primary):") or string.match(heading, ":(primary)$") or string.match(heading, ":(%w+ primary):") or string.match(heading, ":(%w+ primary)$")
-                    if not primary_info and (not (string.match(heading, ":(second):") or string.match(heading, ":(second)$") or string.match(heading, ":(held):") or string.match(heading, ":(held)$") or string.match(heading, ":(maintained):") or string.match(heading, ":(maintained)$") or string.match(heading, ":(sustained):") or string.match(heading, ":(sustained)$") or string.match(heading, ":(seme on field):") or string.match(heading, ":(seme on field)$") or string.match(heading, ":(tertiary):") or string.match(heading, ":(tertiary)$") or string.match(heading, ":(debruising):") or string.match(heading, ":(debruising)$") or string.match(heading, ":(overall):") or string.match(heading, ":(overall)$"))) then
-                        primary_info = "primary"
-                    end
-                    if primary_info then
-                        if charge_lookup[item_code] and charge_lookup[item_code]["charges"] then
-                            if type(charge_lookup[item_code]["charges"]) == "table" then
-                                for k, c in ipairs(charge_list) do
-                                    table.insert(record_primary_charges, c)
+                    local record_charge_group_info = charge_group_info(heading)
+                    local primary_info = record_charge_group_info["primary"] or (not record_charge_group_info["known"] and "primary")
+
+                    for k, group in ipairs({"primary", "secondary", "tertiary", "overall"}) do
+                        if record_charge_group_info[group] or not record_charge_group_info["known"] then
+                            if charge_lookup[item_code] and charge_lookup[item_code]["charges"] then
+                                if type(charge_lookup[item_code]["charges"]) == "table" then
+                                    for k, c in ipairs(charge_list) do
+                                        table.insert(record_charges[group], c)
+                                    end
+                                else
+                                    table.insert(record_charges[group], charge_lookup[item_code]["charges"])
                                 end
                             else
-                                table.insert(record_primary_charges, charge_lookup[item_code]["charges"])
+                                table.insert(record_charges[group], item_code)
                             end
-                        else
-                            table.insert(record_primary_charges, item_code)
-                        end
 
+                            for i, tincture_data in ipairs(item_tinctures(heading)) do
+                                table.insert(record_tinctures[group], tincture_data["tincture"])
+                            end
+                        end
+                    end
+
+                    if primary_info then
                         local group_n = string.match(primary_info, "g(%d+)pn?a")
                         group_n = tonumber(group_n)
                         local charge_n = string.match(heading, ":(%d+):") or string.match(heading, ":(%d+)$")
@@ -386,10 +414,6 @@ function p.process_oanda(args)
                                 end
                             end
                         end
-
-                        for i, tincture_data in ipairs(item_tinctures(heading)) do
-                            table.insert(record_primary_tinctures, tincture_data["tincture"])
-                        end
                     end
                 end
             end
@@ -404,8 +428,15 @@ function p.process_oanda(args)
                 ["armory"] = {
                     ["field_divisions"] = {},
                     ["field_tinctures"] = remove_duplicates(record_field_tinctures),
-                    ["primary_charges"] = remove_duplicates(record_primary_charges),
-                    ["primary_numbers"] = remove_duplicates(record_primary_numbers)
+                    ["primary_charges"] = remove_duplicates(record_charges["primary"]),
+                    ["primary_tinctures"] = remove_duplicates(record_tinctures["primary"]),
+                    ["primary_numbers"] = remove_duplicates(record_primary_numbers),
+                    ["secondary_charges"] = remove_duplicates(record_charges["secondary"]),
+                    ["secondary_tinctures"] = remove_duplicates(record_tinctures["secondary"]),
+                    ["tertiary_charges"] = remove_duplicates(record_charges["tertiary"]),
+                    ["tertiary_tinctures"] = remove_duplicates(record_tinctures["tertiary"]),
+                    ["overall_charges"] = remove_duplicates(record_charges["overall"]),
+                    ["overall_tinctures"] = remove_duplicates(record_tinctures["overall"])
                 }
             }
             if record_field_divisions["division"] then
