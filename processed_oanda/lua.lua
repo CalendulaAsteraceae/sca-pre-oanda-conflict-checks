@@ -603213,7 +603213,7 @@ return {
 			["tertiary_charges"] = {"CARTOUCHE", "LETTERS,RUNES AND SYMBOLS", "MUSICAL INSTR-HORN AND TRUMPET"},
 			["field_tinctures"] = {}
 		},
-		["blazon"] = "(Tinctureless) Two cartouches conjoined in fess, the dexter surmounting the sinister at the edge, on the dexter cartouche two trumpets in saltire, bells in chief, on the sinister cartouche a triton's trumpet shell palewise, in chief the word \"ATLANTIA\" and in base the letters "COH.""
+		["blazon"] = "(Tinctureless) Two cartouches conjoined in fess, the dexter surmounting the sinister at the edge, on the dexter cartouche two trumpets in saltire, bells in chief, on the sinister cartouche a triton's trumpet shell palewise, in chief the word \"ATLANTIA\" and in base the letters \"COH.\""
 	},
 	{
 		["blazon"] = "(Tinctureless) A beacon enflamed.",
