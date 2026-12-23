@@ -610,13 +610,13 @@ end
 
 function p.potential_conflicts(args)
     args = args or {}
-
+    
     args["letter_date"] = args["letter_date"] and args["letter_date"]["year"] and args["letter_date"]["month"] and args["letter_date"]
     args["min_date"] = args["min_date"] and args["min_date"]["year"] and args["min_date"]["month"] and args["min_date"]
     if not args["min_date"] and args["letter_date"] then
         args["min_date"] = {
-            ["year"] = (args["letter_date"]["month"] > 6 and args["letter_date"]["year"]) or args["letter_date"]["year"] - 1,
-            ["month"] = (args["letter_date"]["month"] > 6 and args["letter_date"]["month"] - 6) or args["letter_date"]["month"] + 6
+            ["year"] = args["letter_date"]["year"] - 1,
+            ["month"] = args["letter_date"]["month"]
         }
     end
 
@@ -637,26 +637,25 @@ function p.potential_conflicts(args)
                             end
                         end
                     end
-                    -- TODO: check letter items for conflicts with field tincture and primary charge tincture, only include items which have conflicts with a letter item
-                    if #letter_items > 0 then
+                    local letter_item_conflicts = {}
+                    for i = 1, #letter_items do
+                        for j = i + 1, #letter_items do
+                            if points_of_difference(letter_items[i]["armory"], letter_items[j]["armory"]) < dcs_to_clear_conflict then
+                                table.insert(letter_item_conflicts, letter_items[i])
+                                table.insert(letter_item_conflicts, letter_items[j])
+                            end
+                        end
+                        for j, record in ipairs(other_items) do
+                            if points_of_difference(letter_items[i]["armory"], record["armory"]) < dcs_to_clear_conflict then
+                                table.insert(letter_item_conflicts, letter_items[i])
+                                table.insert(letter_item_conflicts, record)
+                            end
+                        end
+                    end
+                    if #letter_item_conflicts > 0 then
                         conflicts[field] = conflicts[field] or {}
                         conflicts[field][n] = conflicts[field][n] or {}
-                        conflicts[field][n][charge] = {}
-                        for i = 1, #letter_items do
-                            for j = i + 1, #letter_items do
-                                if points_of_difference(letter_items[i]["armory"], letter_items[j]["armory"]) < dcs_to_clear_conflict then
-                                    table.insert(conflicts[field][n][charge], letter_items[i])
-                                    table.insert(conflicts[field][n][charge], letter_items[j])
-                                end
-                            end
-                            for j, record in ipairs(other_items) do
-                                if points_of_difference(letter_items[i]["armory"], record["armory"]) < dcs_to_clear_conflict then
-                                    table.insert(conflicts[field][n][charge], letter_items[i])
-                                    table.insert(conflicts[field][n][charge], record)
-                                end
-                            end
-                            conflicts[field][n][charge] = remove_duplicates(conflicts[field][n][charge])
-                        end
+                        conflicts[field][n][charge] = remove_duplicates(letter_item_conflicts)
                     end
                 end
             end
