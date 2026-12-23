@@ -365,7 +365,7 @@ function p.process_oanda(args)
                         if record_charge_group_info[group] or not record_charge_group_info["known"] then
                             if charge_lookup[item_code] and charge_lookup[item_code]["charges"] then
                                 if type(charge_lookup[item_code]["charges"]) == "table" then
-                                    for k, c in ipairs(charge_list) do
+                                    for k, c in ipairs(charge_lookup[item_code]["charges"]) do
                                         table.insert(record_charges[group], c)
                                     end
                                 else
