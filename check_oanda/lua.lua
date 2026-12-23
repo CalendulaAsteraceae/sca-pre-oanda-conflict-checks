@@ -122,7 +122,6 @@ local tincture_class_lookup = {
     ["proper"] = {["light"] = true, ["dark"] = true, ["neutral"] = true},
     ["purpure"] = {["dark"] = true},
     ["sable"] = {["dark"] = true},
-    ["tinctureless"] = {["light"] = true, ["dark"] = true, ["neutral"] = true},
     ["vair"] = {["neutral"] = true},
     ["vert"] = {["dark"] = true}
 }
@@ -252,9 +251,9 @@ local charge_tincture_lookup = {
 
 function item_tinctures(heading)
     local tinctures = {}
+
     local tincture1 = string.match(heading, ":~ ([^:]*):") or string.match(heading, ":~ ([^:]*)$")
     local tincture2 = string.match(heading, ":~and ([^:]*):") or string.match(heading, ":~and ([^:]*)$")
-
     for k, tincturen in ipairs({tincture1, tincture2}) do
         if tincture_class[tincturen] then
             for tincture, classes in pairs(tincture_class_lookup) do
@@ -270,10 +269,8 @@ function item_tinctures(heading)
     for class, data in pairs(tincture_class) do
         if string.match(heading, ":(" .. class .. "):") or string.match(heading, ":(" .. class .. ")$") then
             for tincture, classes in pairs(tincture_class_lookup) do
-                if class == "tinctureless" then
-                    table.insert(tinctures, {["tincture"] = tincture, ["divided"] = true})
-                end
                 if class == "tinctureless" or classes[class] then
+                    table.insert(tinctures, {["tincture"] = tincture, ["divided"] = true})
                     table.insert(tinctures, {["tincture"] = tincture, ["divided"] = false})
                 end
             end
@@ -281,7 +278,25 @@ function item_tinctures(heading)
     end
 
     for tincture, data in pairs(tincture_class_lookup) do
-        table.insert(tinctures, {["tincture"] = tincture, ["divided"] = false})
+        if string.match(heading, ":(" .. tincture .. "):") or string.match(heading, ":(" .. tincture .. ")$") then
+            if string.match(tincture, "multicolor") and tincture1 and tincture2 then
+                --
+            elseif string.match(tincture, "multicolor") then
+                if tincture == "multicolor" then
+                    table.insert(tinctures, {["tincture"] = "multicolor light", ["divided"] = false})
+                    table.insert(tinctures, {["tincture"] = "multicolor neutral", ["divided"] = false})
+                    table.insert(tinctures, {["tincture"] = "multicolor dark", ["divided"] = false})
+                    table.insert(tinctures, {["tincture"] = "multicolor light", ["divided"] = true})
+                    table.insert(tinctures, {["tincture"] = "multicolor neutral", ["divided"] = true})
+                    table.insert(tinctures, {["tincture"] = "multicolor dark", ["divided"] = true})
+                elseif tincture == "multicolor light" or tincture == "multicolor neutral" or tincture == "multicolor dark" then
+                    table.insert(tinctures, {["tincture"] = tincture, ["divided"] = false})
+                    table.insert(tinctures, {["tincture"] = tincture, ["divided"] = true})
+                end
+            elseif
+                table.insert(tinctures, {["tincture"] = tincture, ["divided"] = false})
+            end
+        end
     end
 
     return remove_duplicates(tinctures)
