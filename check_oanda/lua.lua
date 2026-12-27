@@ -1,6 +1,7 @@
 local p = {}
 
 local oanda = require('oanda.lua')
+local oanda_potential = require('oanda_potential.lua')
 local processed_oanda = require('processed_oanda.lua')
 
 local function date_leq(date1, date2)
@@ -330,9 +331,17 @@ end
 
 function p.process_oanda(args)
     args = args or {}
-
+    local joined_oanda = {}
     local armory_of_interest = {}
+
     for i, record in ipairs(oanda) do
+        table.insert(joined_oanda, record)
+    end
+    for i, record in ipairs(oanda_potential) do
+        table.insert(joined_oanda, record)
+    end
+
+    for i, record in ipairs(joined_oanda) do
         if record["armory"] and #(record["armory"]) > 0 then
             local record_field_divisions = {}
             local record_field_tinctures = {}
