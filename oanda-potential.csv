@@ -1,5 +1,5 @@
 Name	Source	Type	Info
-Absolon of Hereford	202611X	d	(Fieldless) Two tridents in saltire surmounted by a halberd argent	(NOT REGISTERED 2026-08-31 LOI)	BASE	NO	POLE-AXE	TRIDENT
+Absolon of Hereford	202611X	d	(Fieldless) Two tridents in saltire surmounted by a halberd argent	(NOT REGISTERED 2026-08-31 LOI)	NO	POLE-AXE	TRIDENT
 �ed Ua Rogailligh	202612O	b	Vert, a coyote and a hare sejant respectant argent, and on a chief embattled Or a triquetra vert	(NOT REGISTERED 2026-09-28 LOI)	CHIEF	TRIQUETRA	VT	FIELD:vert
 Agneta de Staunton	202612H	b	Per bend purpure and vert, on a sun argent, an ankh sable.	(NOT REGISTERED 2026-09-06 LOI)	PB	SUN
 Aiden Haak	202612W	b	Argent, two squirrels combatant brown proper, on a chief azure an acorn Or.	(NOT REGISTERED 2026-07-30 LOI)	AR	FIELD:argent	BEAST-SQUIRREL AND SKUNK	CHIEF	FRUIT-NUT,ACORN
@@ -9,7 +9,7 @@ Ajax of Villa Frumentaria	202702K	b	Per saltire sable and gules, a winged domest
 al-Yasamin al-Sardaniyya	202701E	d	(Fieldless) A caldera gringolada sable, the serpents vert	(NOT REGISTERED 2026-10-31 LOI)	NO	PEN	REPTILE-SNAKE
 Ale Snepil	202702D	b	Azure, a chevron and in base a sheaf of three arrows argent	(NOT REGISTERED 2026-11-29 LOI)	ARROW	AZ	FIELD:azure	CHEVRON
 Aleksander Valahul	202612n	b	Per bend wavy azure and vert, a sea-horse and in chief a comet in reversed argent	(NOT REGISTERED 2026-09-30 LOI)	BEAST-HORSE	COMET	MONSTER-SEA HORSE AND SEA UNICORN	PB
-Alexander ap Odde	202701Q	b	Sable, two unicorns combatant argent within an annulet of eight mullets within an orle Or	(NOT REGISTERED 2026-10-10 LOI)	ANNULET	MONSTER-UNICORN	ORLE AND TRESSURE	SA	FIELD:sable	STAR
+Alexander ap Odde	202701Q	b	Sable, two unicorns combatant argent within an annulet of eight mullets within an orle Or	(NOT REGISTERED 2026-10-10 LOI)	ANNULET	MONSTER-UNICORN	ORLE AND TRESSURE:second	SA	FIELD:sable	STAR
 Alexander von Schwetzingen	202612W	b	Quarterly sable and argent, heart gules winged Or.	(NOT REGISTERED 2026-07-30 LOI)	HEART	QLY	WING	WINGED OBJECT
 Alexandra ingen Shuibhne	202702Q	d	(Fieldless) A roost cock per bend sinister Or and vert	(NOT REGISTERED 2026-11-13 LOI)	NO
 Alexis Agricola	202612A	b	Azure, on a pale sable fimbriated argent between two bees proper a potato plant eradicated argent	(NOT REGISTERED 2026-10-12 LOI)	AZ	FIELD:azure	INSECT-BEE AND WASP	PALE:1
@@ -93,7 +93,7 @@ Buckland Cross, Barony of	202612E	d	Per fess embattled sable and argent, in pale
 Buckland Cross, Barony of	202612E	d	Argent, on a chevron inverted sable a stag's massacre argent, in chief a heart enflamed to chief azure	(NOT REGISTERED 2026-09-30 LOI)	AR	FIELD:argent	CHEVRON*7	FIRE AND FLAME	HEART
 Cadmus Lochagus	202612X	b	Per bend sinister rayonny sable and argent goutty de sang, a human jawbone argent.	(NOT REGISTERED 2026-09-30 LOI)	BONE	FIELD TREATMENT-SEME (GOUTTY)	GOUTE	HUMAN FIGURE	PB	PBS
 Caecilia Sarrazin de Narbona	202701E	b	Purpure, between the horns of a decrescent argent a goblet Or, on a chief argent two axes in saltire sable	(NOT REGISTERED 2026-10-31 LOI)	AXE	CHIEF	CRESCENT	CUP	MUSICAL INSTR-HORN AND TRUMPET	PU	FIELD:purpure
-Caer Gwyn, Shire of	202611M	d	Or, a bluebell sprig vert flowered azure issuant from a mount vert.	(NOT REGISTERED 2026-08-31 LOI)	BASE	BELL	OR	PLANT-SPRIG
+Caer Gwyn, Shire of	202611M	d	Or, a bluebell sprig vert flowered azure issuant from a mount vert.	(NOT REGISTERED 2026-08-31 LOI)	BASE:second	BELL	OR	PLANT-SPRIG
 Cailin mac Aonghuis	202702Q	b	Per pale indented Or semy of grenades bendwise sinister proper and bendy gules and ermine	(NOT REGISTERED 2026-11-13 LOI)	GRENADE	PPALE
 Cainneach mac Somhairle	202612O	b	Bendy purpure and Or, a goose rousant wings displayed argent maintaining in its beak a sword argent handled of wood and quilloned and pommeled of grey iron proper	(NOT REGISTERED 2026-09-28 LOI)	FIELD DIV.-BENDY	HAND AND GAUNTLET	HANDLE	SWORD	WING	WINGS
 Caldwell Hobbes	202612K	b	Per pale wavy vert and azure, a natural tiger contourny proper and a fish haurient argent	(NOT REGISTERED 2026-09-04 LOI)	FISH8OTHER	PAVILION AND TENT	PPALE
@@ -109,7 +109,7 @@ Catalina da Ragusa	202701Q	d	(Fieldless) On a flask argent a belladonna blossom 
 Catalina da Ragusa	202701Q	b	Per pale sable and argent, a phoenix counterchanged rising from flames counterchanged Or and gules and maintaining between the tips of its upraised wings a belladonna blossom in profile purpure	(NOT REGISTERED 2026-10-10 LOI)	FIRE AND FLAME	MONSTER-PHOENIX	PPALE	WING	WINGS
 Cathal an Chleitigh	202702E	b	Sable, in pale an opossum statant atop a skull and in chief an escarbuncle argent	(NOT REGISTERED 2026-11-30 LOI)	ESCARB	HEAD-HUMAN SKULL:1	SA	FIELD:sable
 Cato di Napoli	202611S	b	Sable, a lion's jambe bendwise between in bend sinister two orange blossoms argent	(NOT REGISTERED 2026-08-31 LOI)	BS	CAT	SA	FIELD:sable
-Ceallach ingen Domhnaill	202611D	b	Vert, a triquetra interlaced with an annulet in an orle Or.	(NOT REGISTERED 2026-08-25 LOI)	ANNULET	ORLE AND TRESSURE	TRIQUETRA	VT	FIELD:vert
+Ceallach ingen Domhnaill	202611D	b	Vert, a triquetra interlaced with an annulet in an orle Or.	(NOT REGISTERED 2026-08-25 LOI)	ANNULET	ORLE AND TRESSURE:second	TRIQUETRA	VT	FIELD:vert
 Ceara inghean �dhaimh	202612w	b	Per saltire argent and purpure, two hearts vert and two shoes toes to center argent	(NOT REGISTERED 2026-09-29 LOI)	CLOTHING-BOOT AND SHOE	HEART	PSALT
 Cecilia Baptista d'Arzenta	202612X	d	(Fieldless) A rapier proper bendwise sinister transfixing a breadloaf Or	(NOT REGISTERED 2026-09-30 LOI)	NO	SWORD
 Cecilia Baptista d'Arzenta	202612X	d	(Fieldless) In saltire a wooden spoon and a rapier proper	(NOT REGISTERED 2026-09-30 LOI)	FORK AND SPOON	NO	SWORD
@@ -121,7 +121,7 @@ Chiara Grassi	202612W	d	(Fieldless) A winged domestic cat sejant contourney, win
 Christine Woayde	202612O	d	Quarterly vert and azure, two hedgehogs in bend sinister Or, as augmentation in bend two pairs of keys inverted wards to center in saltire Or	(NOT REGISTERED 2026-09-28 LOI)	BEAST-HEDGEHOG	BS	KEY	QLY
 Claudio de Cassiopi	202702X	b	Papellony vert and argent, a squirrel rampant contourny Or	(NOT REGISTERED 2026-11-30 LOI)	BEAST-SQUIRREL AND SKUNK
 Cobflaith ingen Sitriucca meic �mair	202612n	d	Per saltire gules and purpure, a wolf rampant argent spotted of diverse tinctures and in chief a pair of hands couped close light-skinned proper, the right hand with six fingers	(NOT REGISTERED 2026-09-30 LOI)	DOG	HAND AND GAUNTLET	PAVILION AND TENT	PSALT
-Cocceius Maximus	202612A	b	Per pale argent and sable, a roost cock dexter forleg raised counterchanged	(NOT REGISTERED 2026-09-30 LOI)	LEG AND FOOT-BEAST	ORLE AND TRESSURE	PPALE
+Cocceius Maximus	202612A	b	Per pale argent and sable, a roost cock dexter forleg raised counterchanged	(NOT REGISTERED 2026-09-30 LOI)	LEG AND FOOT-BEAST	PPALE
 Contze Villicus	202701N	d	Per pale checky sable and argent and gules, a lion's jambe erased bendwise Or	(NOT REGISTERED 2026-10-13 LOI)	CAT	PPALE
 Cordula Sturm	202612Q	b	Or, a heart gules transfixed by two arrows in saltire sable flighted, a chief triangular azure	(NOT REGISTERED 2026-09-11 LOI)	ARROW	CHIEF	HEART	OR
 Corey the Impatient	202612N	b	Per chevron gules and sable, a lobster Or	(NOT REGISTERED 2026-10-12 LOI)	FISH-LOBSTER AND CRAB	PC
@@ -150,13 +150,13 @@ Devorah de Courtenay	202701N	b	Sable, a heron rising sustaining in both feet a h
 Diamante da Magenta	202701N	d	(Fieldless) A dragon passant barry and per pale Or and sable	(NOT REGISTERED 2026-10-13 LOI)	DRAGON	NO
 Diana Doria	202612O	d	(Fieldless) A grey ass proper sustaining in its mouth a thistle proper	(NOT REGISTERED 2026-09-28 LOI)	FLOWER-THISTLE	NO
 Diego Tigre	202611R	d	(Fieldless) A die sable marked on the leading face with a panther rampant and on the other faces with pips Or.	(NOT REGISTERED 2026-08-31 LOI)	DICE	MONSTER-PANTHER	NO
-Dillena o'r Gwyrddol	202702E	b	Vert, in pale two elderflower blossoms within a double tressure argent	(NOT REGISTERED 2026-11-30 LOI)	ORLE AND TRESSURE	VT	FIELD:vert
+Dillena o'r Gwyrddol	202702E	b	Vert, in pale two elderflower blossoms within a double tressure argent	(NOT REGISTERED 2026-11-30 LOI)	ORLE AND TRESSURE:second	VT	FIELD:vert
 Dirck de Jager	202701R	d	Azure, three spear heads one and two Or within a sea serpent in annulo vorant of its own tail argent	(NOT REGISTERED 2026-10-13 LOI)	AZ	FIELD:azure	HEAD	MONSTER-SEA SERPENT	PEN	REPTILE-SNAKE	SPEAR AND LANCE
 Dirk Ivanovich	202703N	b	Gules, a pile argent and overall a dragon passant Or	(NOT REGISTERED 2026-12-02 LOI)	DRAGON	GU	FIELD:gules	PILE
 Dirk Ivanovich	202703N	d	Or, a gorgon's head cabossed gules	(NOT REGISTERED 2026-12-02 LOI)	HEAD	OR
-Donnchad mac Donnchaid � Donnchada	202612N	b	Vert, in pale a demi-opossum affronty proper issuant from a pumpkin Or within an orle of vine argent	(NOT REGISTERED 2026-10-12 LOI)	BEAST9DEMI	ORLE AND TRESSURE	PLANT-VINE	VT	FIELD:vert
+Donnchad mac Donnchaid � Donnchada	202612N	b	Vert, in pale a demi-opossum affronty proper issuant from a pumpkin Or within an orle of vine argent	(NOT REGISTERED 2026-10-12 LOI)	BEAST9DEMI	ORLE AND TRESSURE:second	PLANT-VINE	VT	FIELD:vert
 Drengi Svensson	202612M	b	Per fess vert and sable, a sword inverted argent between flaunches Or	(NOT REGISTERED 2026-09-30 LOI)	FLAUNCH	PFESS	SWORD
-Drifa Sn�risdottir	202611X	b	Azure, an escarbuncle of six arms and on a point pointed argent a lily azure	(NOT REGISTERED 2026-08-31 LOI)	ARM	AZ	FIELD:azure	BASE	ESCARB
+Drifa Sn�risdottir	202611X	b	Azure, an escarbuncle of six arms and on a point pointed argent a lily azure	(NOT REGISTERED 2026-08-31 LOI)	ARM	AZ	FIELD:azure	BASE:second	ESCARB
 Duncan Falconer	202702C	d	Per fess gules and sable, a wall argent masoned sable, between five eagles Or and issuant from base a phoenix Or issuant from flames.	(NOT REGISTERED 2026-11-30 LOI)	BIRD:2 or more	FIELD TREATMENT-MASONED	FIRE AND FLAME	MONSTER-PHOENIX	PFESS
 Duncan Falconer	202702C	b	Per fess embattled gules and sable, in chief five five eagles in cross Or and in base a clenched gauntlet argent.	(NOT REGISTERED 2026-11-30 LOI)	BIRD:2 or more	HAND AND GAUNTLET	PFESS
 Dwynwen Caerdydd	202701m	d	(Fieldless) A bee per pall inverted vert, purpure, and argent within and conjoined to an annulet per pall argent, purpure, and vert.	(NOT REGISTERED 2026-10-04 LOI)	ANNULET	INSECT-BEE AND WASP	NO	PALL	PALL*7
@@ -192,10 +192,10 @@ Eydis Drifa	202701m	d	(Fieldless) A sheaf of arrows within and conjoined to an a
 Ezechiel Corbin	202611D	b	Lozengy gules and argent, a raven rising dexter maintaining an hourglass, both sable.	(NOT REGISTERED 2026-08-25 LOI)	BIRD	FIELD DIV.-LOZENGY OR FUSILY	HOURGLASS
 Ezra de Barcelona	202702M	d	Per bend sable and gules, a musket bendwise sinister argent	(NOT REGISTERED 2026-11-30 LOI)	PB
 Fabian Sable	202701w	b	Per chevron azure and vert, a chevron ploy� argent, in chief two ermines combattant proper	(NOT REGISTERED 2026-10-29 LOI)	CHEVRON	PC
-Faolan mac Brain	202612n	b	Per fess sable and vert, in pale a moon in her plenitude and an axe argent all within an orle of chain Or	(NOT REGISTERED 2026-09-30 LOI)	AXE	CHAIN	MOON	ORLE AND TRESSURE	PFESS	ROUNDEL
+Faolan mac Brain	202612n	b	Per fess sable and vert, in pale a moon in her plenitude and an axe argent all within an orle of chain Or	(NOT REGISTERED 2026-09-30 LOI)	AXE	CHAIN	MOON	ORLE AND TRESSURE:second	PFESS	ROUNDEL
 Felicity the Fool	202612A	b	Per pale lozengy argent and vert and lozengy Or and purpure, a fox rampant guardant proper attired of a jester's hat azure	(NOT REGISTERED 2026-09-30 LOI)	DOG	PPALE
 Felix fitz Pierce	202612N	b	Per chevron Or and gules, a three-headed, three-tailed wolf within a bordure rayonny sable	(NOT REGISTERED 2026-09-08 LOI)	BORDURE	DOG	HEAD	PC
-Felix le Sauvage	202701M	b	Azure, a phoenix Or rising from flames proper within an orle of vine argent	(NOT REGISTERED 2026-10-31 LOI)	AZ	FIELD:azure	FIRE AND FLAME	MONSTER-PHOENIX	ORLE AND TRESSURE	PLANT-VINE
+Felix le Sauvage	202701M	b	Azure, a phoenix Or rising from flames proper within an orle of vine argent	(NOT REGISTERED 2026-10-31 LOI)	AZ	FIELD:azure	FIRE AND FLAME	MONSTER-PHOENIX	ORLE AND TRESSURE:second	PLANT-VINE
 Fella-Bjorn Gunnarsson	202703G	d	Sable, a bear rampant and in chief three roses argent.	(NOT REGISTERED 2026-12-02 LOI)	BEAST-BEAR	ROSE	SA	FIELD:sable
 Fergus Kinloch	202611Q	b	Per chevron azure and vert, three bees and a thistle Or	(NOT REGISTERED 2026-08-12 LOI)	FLOWER-THISTLE	INSECT-BEE AND WASP	PC
 Fergus � Dubh�in	202702Q	b	Vert, two triquetra knots and a harp and on a chief embattled Or, a fox courant to sinister gules	(NOT REGISTERED 2026-11-13 LOI)	CHIEF	DOG	HARP	KNOT AND ROPE	TRIQUETRA	VT	FIELD:vert
@@ -208,7 +208,7 @@ Fionna nic Alisdair	202611K	d	(Fieldless) A polypus bendwise sinister Or charged
 Frederick von Rosen	202612w	d	Argent, a chameleon rampant within an orle azure	(NOT REGISTERED 2026-09-29 LOI)	AR	FIELD:argent	ORLE AND TRESSURE
 Frederick von Rosen	202701w	d	Per fess azure and Or, two eyes argent dexter eye irised gules and sinister eye irised vert and a mouth proper	(NOT REGISTERED 2026-10-29 LOI)	EYE	FLOWER-IRIS AND ORCHID	PFESS
 Friedrich Langbein	202701G	b	Gules, a bee proper, a chief wavy and a bordure Or	(NOT REGISTERED 2026-11-08 LOI)	BORDURE	CHIEF	GU	FIELD:gules	INSECT-BEE AND WASP
-Fr��a ��rbjarnard�ttir	202702w	b	Vert, a horse statant contourny argent estencely sable within an orle of eight daisies argent	(NOT REGISTERED 2026-11-29 LOI)	BEAST-HORSE	FIELD TREATMENT-SEME (ESTENCELY)	ORLE AND TRESSURE	VT	FIELD:vert
+Fr��a ��rbjarnard�ttir	202702w	b	Vert, a horse statant contourny argent estencely sable within an orle of eight daisies argent	(NOT REGISTERED 2026-11-29 LOI)	BEAST-HORSE	FIELD TREATMENT-SEME (ESTENCELY)	VT	FIELD:vert
 Gabriel de Burgh	202612M	d	(Fieldless) A raven contourny sable maintaining in its talons a grenade proper	(NOT REGISTERED 2026-09-30 LOI)	BIRD	GRENADE	NO
 Gabriel Goodfellow	202611M	b	Per chevron ploy� per pale azure and sable and argent, a comet throughout gyronny Or and gules	(NOT REGISTERED 2026-08-31 LOI)	COMET	PC
 Gabriel Paulard	202702E	d	(Fieldless) On a sea-dragon purpure a fleur-de-lys argent	(NOT REGISTERED 2026-11-30 LOI)	DRAGON	FDL:1	MONSTER-SEA DRAGON AND SEA GRIFFIN	NO
@@ -238,7 +238,7 @@ Grace Ambrosia Corwin	202611R	d	(Fieldless) A mullet within and conjoined to an 
 Grard Fraser	202702Q	b	Quarterly gules and argent, a bordure Or semy-de-lys sable	(NOT REGISTERED 2026-11-13 LOI)	BORDURE	QLY
 Grey Niche, Barony of	202703G	d	Sable, on a pile Or between in base two estoiles argent a laurel wreath vert, for augmentation in canton three mullets one and two argent, and for augmentation in sinister canton a ram's head erased argent armed Or collared gules	(NOT REGISTERED 2026-12-02 LOI)	CANTON	ESTOILE	HEAD	LW	PILE	SA	FIELD:sable	STAR	WREATH,OTHER
 Grimald the Faithful	202611A	b	Per bend sinister azure and sable, within an open-doored lantern Or a flame proper	(NOT REGISTERED 2026-08-31 LOI)	FIRE AND FLAME	GATE AND DOOR	PB	PBS	PEN
-Gr�mmundr hinn Rau�i	202612W	b	Gules, a dog courant Or maintaining in its mouth an axe argent hafted proper, a base wavy barry wavy Or and sable.	(NOT REGISTERED 2026-09-30 LOI)	AXE	BASE	DOG	GU	FIELD:gules
+Gr�mmundr hinn Rau�i	202612W	b	Gules, a dog courant Or maintaining in its mouth an axe argent hafted proper, a base wavy barry wavy Or and sable.	(NOT REGISTERED 2026-09-30 LOI)	AXE	BASE:second	DOG	GU	FIELD:gules
 Grissel inghean Dhaibidh	202612Q	b	Azure semy of flowering dogwood blossoms argent, a white-faced opossum salient to sinister proper maintaining in its tail a knife bendwise argent handled sable	(NOT REGISTERED 2026-08-10 LOI)	AZ	FIELD:azure	HAND AND GAUNTLET	HANDLE	SWORD
 Guda Fuchs	202612M	b	Argent, on a chevron vert two foxes courant respectant regardant Or and in chief a fox's mask affronty purpure	(NOT REGISTERED 2026-09-30 LOI)	AR	FIELD:argent	CHEVRON	HEADDOG:affronty	MASK
 Guenllean Lagomia	202701M	b	Per bend sinister wavy azure and purpure, an increscent argent and wyvern, wings displayed Or	(NOT REGISTERED 2026-10-31 LOI)	CRESCENT	DRAGON	PB	PBS	WING	WINGS
@@ -246,17 +246,17 @@ Guillaume Fran�ois Rolland de Gonzac	202612O	d	Or, between two dances a rest a
 Gunnar inn kyrri	202611N	b	Per pale vert and argent, a wolf rampant to sinister and a boar rampant counterchanged, on a chief sable three estoiles argent	(NOT REGISTERED 2026-08-15 LOI)	BEAST-BOAR	CHIEF	DOG	ESTOILE	PPALE
 Gunnarr the Red	202701w	b	Per fess wavy azure and gules, a drakkar with oars shipped argent	(NOT REGISTERED 2026-10-29 LOI)	PFESS	SHIP
 Gunnarr �orfinsson	202612H	b	Azure, a cross formy throughout argent, in bend a drakkar ship and a norse helm Or	(NOT REGISTERED 2026-09-06 LOI)	AZ	FIELD:azure	CRAC	CROSS	SHIP
-Gustavo Egidio	202611X	b	Per chevron azure and Or, an owl displayed argent maintaining a serpent in annulo vorant of its own tail head to base sable, in chief a plate, an orle counterchanged	(NOT REGISTERED 2026-08-31 LOI)	BIRD	HEAD	ORLE AND TRESSURE	PC	PEN	REPTILE-SNAKE	ROUNDEL
-Gynne Leonard	202701O	b	Argent, a horse courant and a point pointed azure, a bordure compony argent and sable	(NOT REGISTERED 2026-10-30 LOI)	AR	FIELD:argent	BASE	BEAST-HORSE	BORDURE
+Gustavo Egidio	202611X	b	Per chevron azure and Or, an owl displayed argent maintaining a serpent in annulo vorant of its own tail head to base sable, in chief a plate, an orle counterchanged	(NOT REGISTERED 2026-08-31 LOI)	BIRD	HEAD	ORLE AND TRESSURE:second	PC	PEN	REPTILE-SNAKE	ROUNDEL
+Gynne Leonard	202701O	b	Argent, a horse courant and a point pointed azure, a bordure compony argent and sable	(NOT REGISTERED 2026-10-30 LOI)	AR	FIELD:argent	BASE:second	BEAST-HORSE	BORDURE
 Hadrach Du Val	202701E	b	Per bend sinister argent and gules, a horse rampant sable	(NOT REGISTERED 2026-10-31 LOI)	BEAST-HORSE	PB	PBS
 Hagan Ruadh	202611M	b	Per chevron purpure and vert, two roundels and an owl argent	(NOT REGISTERED 2026-08-31 LOI)	BIRD	PC	ROUNDEL
 Haggar� �urs	202611X	b	Sable, on a pile gules fimbriated two ravens rising addorsed and a sledge hammer inverted two and one argent	(NOT REGISTERED 2026-08-31 LOI)	BIRD	HAMMER	PILE	SA	FIELD:sable
-Halima bint Tariq al-Ghassani	202701A	b	Argent, two badger hounds combatant purpure each maintaining a scimitar sable, on a point pointed purpure a pawprint Or	(NOT REGISTERED 2026-10-31 LOI)	AR	FIELD:argent	BASE	BEAST-BADGER	DOG	PAVILION AND TENT	PAW PRINT	SWORD
+Halima bint Tariq al-Ghassani	202701A	b	Argent, two badger hounds combatant purpure each maintaining a scimitar sable, on a point pointed purpure a pawprint Or	(NOT REGISTERED 2026-10-31 LOI)	AR	FIELD:argent	BASE:second	BEAST-BADGER	DOG	PAVILION AND TENT	PAW PRINT	SWORD
 Halld�s Rau�abjarnard�ttir	202702X	b	Argent, in fess a winged bear segreant to sinister and a fox rampant gules, a bordure embattled vert	(NOT REGISTERED 2026-11-30 LOI)	AR	FIELD:argent	BEAST-BEAR	BORDURE	DOG	WING	WINGED OBJECT
 Halldor Rahm	202611D	b	Vert, a chevron embattled and in base an anvil Or	(NOT REGISTERED 2026-08-25 LOI)	ANVIL	CHEVRON	VT	FIELD:vert
 Hamundr Dagrunarson	202612X	b	Azure, a gauntlet aversant Or and on a gusset argent a mullet of eight points azure	(NOT REGISTERED 2026-08-02 LOI)	AZ	FIELD:azure	GORE AND GUSSET	HAND AND GAUNTLET	STAR
 Hamundr Dagrunarson	202612X	d	Azure, a gauntlet aversant Or and in chief a mullet of eight points argent	(NOT REGISTERED 2026-08-02 LOI)	AZ	FIELD:azure	HAND AND GAUNTLET	STAR
-Hannus Warmunthau	202702W	b	Per pale Or and sable, two domestic cats combattant counterchanged, a point pointed ermine.	(NOT REGISTERED 2026-11-30 LOI)	BASE		CAT	PPALE
+Hannus Warmunthau	202702W	b	Per pale Or and sable, two domestic cats combattant counterchanged, a point pointed ermine.	(NOT REGISTERED 2026-11-30 LOI)	BASE:second		CAT	PPALE
 Hans 'Klomster' Pictor von Bismarck	202612D	b	Sable, a keythong rampant argent breathing fire proper maintaining a zweihander sword inverted argent, a bordure parted bordurwise gules and argent	(NOT REGISTERED 2026-09-30 LOI)	BORDURE	FIRE AND FLAME	HAND AND GAUNTLET	KEY	SA	FIELD:sable	SWORD
 Harun al-Najm al-Shirazi	202701E	d	(Fieldless) Seven feathers conjoined in annulo sable	(NOT REGISTERED 2026-10-31 LOI)	FEATHER AND QUILL	NO
 Hauksgar�r, Shire of	202701N	d	Quarterly argent and vert, a feather bendwise and a bordure embattled sable	(NOT REGISTERED 2026-10-08 LOI)	BORDURE	FEATHER AND QUILL	QLY
@@ -272,7 +272,7 @@ Hextild Pecoc	202702M	b	Per bend sinister trefly and counter-trefly Or and purpu
 Hildegard Bergerin	202611Q	b	Gules, a winged cat sejant guardant wings displayed between three mullets of eight points argent.	(NOT REGISTERED 2026-08-12 LOI)		GU	FIELD:gules	STAR	WING	WINGED OBJECT	WINGS
 Hildegard von Lingenfeld	202612W	b	Per bend sinister indented azure and sable, a bend sinister indented Or, overall a cockatrice argent.	(NOT REGISTERED 2026-09-30 LOI)	BEND	BS	DRAGON	PB	PBS
 Hiram of the Golden Plain	202702N	b	Azure, a bend erminois, overall a kingfisher rising argent	(NOT REGISTERED 2026-11-09 LOI)	AZ	FIELD:azure	BEND	FISH8OTHER
-Hj�lmarr ve�r	202612W	b	Per chevron azure and gyronny from the fess point of four Or and gules, in chief two rams combatant argent.	(NOT REGISTERED 2026-07-30 LOI)	BASE	PC
+Hj�lmarr ve�r	202612W	b	Per chevron azure and gyronny from the fess point of four Or and gules, in chief two rams combatant argent.	(NOT REGISTERED 2026-07-30 LOI)	PC	BEAST-GOAT AND SHEEP
 Holta-Bjarki	202611N	b	Azure, a potato plant eradicated Or and a gore ermine	(NOT REGISTERED 2026-08-17 LOI)	AZ	FIELD:azure	GORE AND GUSSET
 Hrefna Gunnars dottir	202611X	b	Per pall arrondi gules, sable and Or, in bend sinister a moth argent and a raven striking sable	(NOT REGISTERED 2026-08-31 LOI)	BIRD	BS	FIELD DIV.-PER PALL	INSECT-BUTTERFLY AND MOTH	PALL
 Hug von Sporck	202612A	d	(Fieldless) In saltire a fork its handle terminating in a spoon argent and a feather azure	(NOT REGISTERED 2026-10-12 LOI)	FEATHER AND QUILL	FORK AND SPOON	HAND AND GAUNTLET	HANDLE	NO
@@ -298,14 +298,14 @@ Jacomo Ramirez	202702S	b	Gules, an ass passant maintaining on its back a tower a
 Jacopo Coniglio	202612Q	b	Gules, two rabbits combattant, in chief a sun between an increscent and decrescent Or	(NOT REGISTERED 2026-09-11 LOI)	BEAST-RABBIT	CRESCENT	GU	FIELD:gules	SUN
 Jacquette d'Anjou	202612n	d	Gules, a greyhound passant Or maintaining under its upraised leg a die Or marked sable	(NOT REGISTERED 2026-09-30 LOI)	DICE	DOG	GU	FIELD:gules	LEG AND FOOT-BEAST
 Jael Michelson	202611X	b	Per pale purpure and sable, an elk's head cabossed Or	(NOT REGISTERED 2026-08-31 LOI)	BEAST-DEER AND STAG	HEAD	PPALE
-Jaya of the East	202702E	b	Argent, a blue jay volant bendwise proper, on a point pointed sable a mullet of four points argent and overall an orle azure	(NOT REGISTERED 2026-11-30 LOI)	AR	FIELD:argent	BASE	ORLE AND TRESSURE	STAR
+Jaya of the East	202702E	b	Argent, a blue jay volant bendwise proper, on a point pointed sable a mullet of four points argent and overall an orle azure	(NOT REGISTERED 2026-11-30 LOI)	AR	FIELD:argent	BASE:second	ORLE AND TRESSURE:second	BASE:second	ORLE AND TRESSURE:overall	STAR
 Jehan le Fort	202701W	b	Per fess embattled sable and gules, in fess a wolf rampant and a raven displayed Or	(NOT REGISTERED 2026-11-08 LOI)	BIRD	DOG	PFESS
 Jehannette Bouchart	202702E	d	(Fieldless) A sprig of alpine milkvetch proper and overall a crescent argent	(NOT REGISTERED 2026-11-30 LOI)	CRESCENT	NO	PLANT-SPRIG
 Jens Brusason	202612M	d	(Fieldless) A pomegrante per bend Or and gules	(NOT REGISTERED 2026-09-30 LOI)	NO
 Jens Brusason	202612M	b	Checky sable and argent, on a fess vert a bull passant argent	(NOT REGISTERED 2026-09-30 LOI)	BEAST-BULL AND BISON	CHECKY	FESS:1	FIELD DIV.-CHECKY
 Jesper of Hannover	202612Q	b	Per fess argent and azure, a demi-eagle issuant from the line of division sable charged in its breast with an icosahedron argent and two swords in saltire proper	(NOT REGISTERED 2026-09-11 LOI)	BEAST9DEMI	PFESS	SWORD
 Jin Huacun	202703G	b	Azure a simurgh rising and on a chief Or a Thor's hammer between a decrescent and an increscent azure.	(NOT REGISTERED 2026-12-02 LOI)	AZ	FIELD:azure	CHIEF	CRESCENT	HAMMER
-Joaquin Velasco	202702A	d	(Fieldless) A fess wavy couped azure surmounted by a feather sable	(NOT REGISTERED 2026-11-30 LOI)	BASE	FEATHER AND QUILL	FESS:1	NO
+Joaquin Velasco	202702A	d	(Fieldless) A fess wavy couped azure surmounted by a feather sable	(NOT REGISTERED 2026-11-30 LOI)	FEATHER AND QUILL	FESS:1	NO
 J�d�s kr�ka	202702Q	b	Per fess argent and azure, an eight-legged horse passant sable and two ravens rising addorsed argent	(NOT REGISTERED 2026-11-13 LOI)	BEAST-HORSE	BIRD	LEG AND FOOT-BEAST	PFESS
 Johannes Kreutzer	202611S	b	Sable, a double-headed eagle argent and in base a death's head Or.	(NOT REGISTERED 2026-08-31 LOI)	HEAD	SA	FIELD:sable
 John ap Griffin	202611C	d	Vert, a griffin segreant contourny Or and for augmentation, maintaining in its forefeet a roundel azure charged with a cross of Caid and a bordure argent.	(NOT REGISTERED 2026-08-31 LOI)	BORDURE	CRAC	CROSS	GRIFFIN	ROUNDEL	VT	FIELD:vert
@@ -313,7 +313,7 @@ John ap Griffin	202611C	b	Vert, a griffin segreant to sinister Or.	(NOT REGISTER
 John Biggeheved	202702Q	b	Azure semy of alternating crosses crosslets and pearled coronets Or pearled argent, on a chief invected argent a lymphad sable	(NOT REGISTERED 2026-11-13 LOI)	AZ	FIELD:azure	CHIEF	CRAC	CROWN:2 or more	SHIP
 John Biggeheved	202702Q	d	Azure semy of alternating crosses crosslets and pearled coronets Or pearled argent, on a chief invected argent a lymphad sable, for augmentation the sail charged with a narwhal and a dolphin haurient respectant argent	(NOT REGISTERED 2026-11-13 LOI)	AZ	FIELD:azure	CHIEF	CRAC	CROWN:2 or more	DOLPHIN	SHIP
 John of Lochac	202611w	b	Per pale sable and gules, a pale dancetty between a falcon contourny and a sun, a bordure Or	(NOT REGISTERED 2026-08-29 LOI)	BORDURE	PALE:1	PPALE
-John Sanford	202612W	b	Per chevron azure and argent, in chevron two comets heads to chief and a trimount azure.	(NOT REGISTERED 2026-07-30 LOI)	BASE	COMET	HEAD	PC
+John Sanford	202612W	b	Per chevron azure and argent, in chevron two comets heads to chief and a trimount azure.	(NOT REGISTERED 2026-07-30 LOI)	BASE:second	COMET	HEAD	PC
 Josef Yosef	202612W	b	Vert, an opossum rampant argent maintaining in its forepaws a bundle of wooden sticks Or, a bordure parted bordurewise Or and purpure.	(NOT REGISTERED 2026-07-30 LOI)	BORDURE	VT	FIELD:vert
 Josef Yosef	202612W	d	(Fieldless) An opossum rampant argent maintaining in its forepaws a bundle of sticks Or.	(NOT REGISTERED 2026-07-30 LOI)	NO
 Joseph von Rapolzwilr	202702H	b	Per bend sinister azure and argent, a cross couped issuant from the line of division argent and a sword bendwise sinister inverted sable	(NOT REGISTERED 2026-11-07 LOI)	CRAC	CROSS	PB	PBS	SWORD
@@ -329,7 +329,7 @@ Kara Sn�bjarnard�ttir	202702O	b	Per bend sinister sable and purpure, a bear 
 Karga Voronoi	202702N	d	Per pale indented sable and argent, a raven's head erased contourny and a wolf's head erased counterchanged	(NOT REGISTERED 2026-11-09 LOI)	BIRD	HEADDOG	HEAD	PPALE
 Karl � Otrstraumi	202702Q	d	(Fieldless) A heron contourny maintaining in its foot a stone sable	(NOT REGISTERED 2026-11-13 LOI)	NO
 Karl � Otrstraumi	202702Q	b	Per bend sinister vert and azure, a heron maintaining in its foot a stone argent	(NOT REGISTERED 2026-11-13 LOI)	PB	PBS
-Kasukabe no Kimi	202701Q	b	Sable, on a mountain Or a wolf rampant gules and in chief a sun Or	(NOT REGISTERED 2026-10-10 LOI)	BASE	DOG	MOUNTAIN	SA	FIELD:sable	SUN
+Kasukabe no Kimi	202701Q	b	Sable, on a mountain Or a wolf rampant gules and in chief a sun Or	(NOT REGISTERED 2026-10-10 LOI)	BASE:second	DOG	MOUNTAIN	SA	FIELD:sable	SUN
 Katariina Parikkalainen	202702Q	b	Sable, on a bend cotised argent three fir sprigs inverted vert	(NOT REGISTERED 2026-11-13 LOI)	BEND	PLANT-SPRIG	SA	FIELD:sable
 Kate Lyn Lovelace	202612A	b	Per chevron fleury counter-fleury Or and azure, three cinquefoils azure pierced Or and twe rapiers in saltire argent	(NOT REGISTERED 2026-09-30 LOI)	PC	ROSE	SWORD
 Katerina Davide	202612M	d	(Fieldless) A raven's head erased sable maintaining in its beak an arrow inverted purpure	(NOT REGISTERED 2026-09-30 LOI)	ARROW	BIRD	HEAD	NO
@@ -355,7 +355,7 @@ Keina Terrickdoutter	202702X	d	(Fieldless) a glove puppet checky azure and Or fa
 Kermeyne du Rosier Dor�	202701A	d	(Fieldless) On a card-pique Or a rose purpure	(NOT REGISTERED 2026-11-08 LOI)	NO	ROSE
 Khulan Khutughtu	202611K	b	Gules, on a chess knight argent a spear azure	(NOT REGISTERED 2026-08-04 LOI)	GU	FIELD:gules	SPEAR AND LANCE
 Kilat sa Kalagan	202702S	b	Per fess wavy gules and barry wavy argent and gules, a demi-sun issuant from the line of division Or.	(NOT REGISTERED 2026-11-30 LOI)	BEAST9DEMI	PFESS	SUN
-Kirkpatrick of Nottinghamshire	202612M	b	Or, a roundel surmounted by four pallets between flaunches sable	(NOT REGISTERED 2026-10-12 LOI)	BASE	FLAUNCH	OR	PALE:2 or more	PALL	ROUNDEL
+Kirkpatrick of Nottinghamshire	202612M	b	Or, a roundel surmounted by four pallets between flaunches sable	(NOT REGISTERED 2026-10-12 LOI)	FLAUNCH	OR	PALE:2 or more	PALL	ROUNDEL
 Kolfinna Egilsdottir	202702X	d	Quarterly sable and gules, a pen bendwise sinister and in sinister base an inkpot Or	(NOT REGISTERED 2026-11-30 LOI)	PEN	QLY
 Kolfinna Fraser	202701O	b	Argent, on a pile inverted azure between two ravens respectant sable a tree eradicated argent, a bordure checky sable	(NOT REGISTERED 2026-10-30 LOI)	AR	FIELD:argent	BIRD	BORDURE	PILE*7	TREE-ROUNDED SHAPE
 Kol�erna Hrafnhauss	202611X	b	Per chevron azure and sable, a wolf rampant and a chief indented argent	(NOT REGISTERED 2026-08-31 LOI)	CHIEF	DOG	PC
@@ -378,7 +378,7 @@ Leofwine byrnewyrhta	202612n	b	Sable, on a pale between two chains palewise arge
 Leofwine Hrafnson	202612H	b	Per saltire argent and sable, a Raven striking purpure.	(NOT REGISTERED 2026-09-06 LOI)	BIRD	PSALT
 Lewis Tea Maker	202612H	b	Per pale wavy azure and argent, a Raven displayed and in chief two cups, counterchanged	(NOT REGISTERED 2026-09-06 LOI)	BIRD	CUP	PPALE
 Liepa Jonaite	202612O	b	Argent, a bear rampant proper, on a tierce rayonny vert three swallows volant to sinister chief argent	(NOT REGISTERED 2026-09-28 LOI)	AR	FIELD:argent	BEAST-BEAR	FLAUNCH	GORE AND GUSSET
-Lif Linad�ttir	202703Q	b	Azure, a dragon in annulo vorant of its own tail and in base a mountain argent	(NOT REGISTERED 2026-12-15 LOI)	AZ	FIELD:azure	BASE	DRAGON	MOUNTAIN
+Lif Linad�ttir	202703Q	b	Azure, a dragon in annulo vorant of its own tail and in base a mountain argent	(NOT REGISTERED 2026-12-15 LOI)	AZ	FIELD:azure	DRAGON	MOUNTAIN
 Lily Dulac	202611K	b	Purpure, in bend a decrescent argent charged with three roundels one and two azure, and a lily argent	(NOT REGISTERED 2026-08-04 LOI)	CRESCENT	PU	FIELD:purpure	ROUNDEL
 Lily MacGregor	202611C	b	Per fess enarched azure mullety Or and vert semy of lilies argent, a unicorn couchant reguardant Or	(NOT REGISTERED 2026-08-31 LOI)	FLOWER-CUP SHAPE	MONSTER-UNICORN	PFESS	STAR
 Lily of Bordermarch	202612X	b	Vert, a lily plant within a wreath of ivy vine argent	(NOT REGISTERED 2026-09-30 LOI)	PLANT-VINE	VT	FIELD:vert	WREATH,OTHER
@@ -390,8 +390,8 @@ Lora de Estwode	202612W	b	Per fess azure and sable, a tree blasted and eradicate
 Lorissa du Griffin	202611C	d	Vert, a griffin segreant contourny Or and for augmentation, maintaining in its forefeet a roundel azure charged with a cross of Caid and a bordure argent.	(NOT REGISTERED 2026-08-31 LOI)	BORDURE	CRAC	CROSS	GRIFFIN	ROUNDEL	VT	FIELD:vert
 Lorissa du Griffin	202611C	b	Vert, a griffin segreant to sinister Or.	(NOT REGISTERED 2026-08-31 LOI)	GRIFFIN	VT	FIELD:vert
 Louis Vauquelin	202701Q	b	Per chevron Or and azure, a wall mirror azure plated argent and a decrescent Or	(NOT REGISTERED 2026-10-10 LOI)	CRESCENT	MIRROR	PC	ROUNDEL
-Luca de Medici	202701E	b	Purpure, a fox sejant guardant Or within an orle of bezants	(NOT REGISTERED 2026-10-31 LOI)	DOG	ORLE AND TRESSURE	PU	FIELD:purpure	ROUNDEL
-Lucien Vasari	202701M	d	Quarterly Or and argent, a kingfisher rising proper, a bordure and a point pointed azure.	(NOT REGISTERED 2026-10-31 LOI)	BASE	BORDURE	FISH8OTHER	QLY
+Luca de Medici	202701E	b	Purpure, a fox sejant guardant Or within an orle of bezants	(NOT REGISTERED 2026-10-31 LOI)	DOG	PU	FIELD:purpure	ROUNDEL
+Lucien Vasari	202701M	d	Quarterly Or and argent, a kingfisher rising proper, a bordure and a point pointed azure.	(NOT REGISTERED 2026-10-31 LOI)	BASE:second	BORDURE	FISH8OTHER	QLY
 Lucius Meg Rufio	202702E	b	Per chevron inverted azure and argent, a serpent in annulo volant of its own tail vert between two compass stars and a trident head counterchanged	(NOT REGISTERED 2026-11-30 LOI)	HEAD	PCI	PEN	REPTILE-SNAKE	STAR	TRIDENT
 Lucius Varius Lepidus	202611E	b	Per bend sinister purpure and sable, a crocodile passant regardant between a mullet of five points and a pen in bend Or	(NOT REGISTERED 2026-08-30 LOI)	PB	PBS	PEN	STAR
 Lucretia Jaquelinne Merciere	202701R	b	Vert, a fox's mask Or and a bordure Or semy of suns sable	(NOT REGISTERED 2026-10-13 LOI)	BORDURE	HEADDOG:affronty	MASK	SUN	VT	FIELD:vert
@@ -402,13 +402,13 @@ Lupus Baltis	202701C	b	Per saltire Or and gules, a wolf statant contourny sable 
 Madison of Forgotten Sea	202702K	b	Purpure mullety of six points, an ounce rampant Or	(NOT REGISTERED 2026-11-05 LOI)	PU	FIELD:purpure	STAR
 Maedhbh an Bhothair	202612M	b	Sable, two piles inverted Or and a chief argent	(NOT REGISTERED 2026-09-30 LOI)	CHIEF	SA	FIELD:sable
 Mag Mor, Barony of	202612K	d	(Fieldless) A bull's head cabossed sable armed argent maintaining in its mouth a sheaf of arrows fesswise reversed Or	(NOT REGISTERED 2026-09-04 LOI)	ARROW	HEAD-BEAST,BULL AND BISON	HEAD	NO
-Mag Mor, Barony of	202612K	d	(Fieldless) A bull's head cabossed sable armed argent surmounting a sword Or	(NOT REGISTERED 2026-09-04 LOI)	BASE	HEAD-BEAST,BULL AND BISON	HEAD	NO	SWORD
+Mag Mor, Barony of	202612K	d	(Fieldless) A bull's head cabossed sable armed argent surmounting a sword Or	(NOT REGISTERED 2026-09-04 LOI)	HEAD-BEAST,BULL AND BISON	HEAD	NO	SWORD
 Mag Mor, Barony of	202612K	d	(Fieldless) A bull's head cabossed sable armed argent and incensed proper, within and conjoined to a four-lobed quadrate cornice Or	(NOT REGISTERED 2026-09-04 LOI)	HEAD-BEAST,BULL AND BISON	HEAD	NO
 Magnus Bjarki	202702w	b	Or, two brown dogs combattant proper	(NOT REGISTERED 2026-11-29 LOI)	DOG:2 or more	OR
 Magnus Halfdanarson	202702C	b	Per fess gules and sable, a wolf rampant argent.	(NOT REGISTERED 2026-11-30 LOI)	DOG	PFESS
-Magnus inn rau�i	202612W	b	Or, a lemon tree eradicated fructed proper, in base a hand, a double tressure sable.	(NOT REGISTERED 2026-07-30 LOI)	HAND AND GAUNTLET	OR	ORLE AND TRESSURE	TREE-ROUNDED SHAPE
+Magnus inn rau�i	202612W	b	Or, a lemon tree eradicated fructed proper, in base a hand, a double tressure sable.	(NOT REGISTERED 2026-07-30 LOI)	HAND AND GAUNTLET	OR	ORLE AND TRESSURE:second	TREE-ROUNDED SHAPE
 Magnus Murlin	202611C	b	Vert, in bend a sun and a wolf's head erased argent.	(NOT REGISTERED 2026-08-31 LOI)	HEADDOG	HEAD	SUN	VT	FIELD:vert
-Maijsa aff Kumalax	202701D	b	Or, a polypus purpure between in chief two hop cones and a base vert.	(NOT REGISTERED 2026-10-27 LOI)	BASE	OR
+Maijsa aff Kumalax	202701D	b	Or, a polypus purpure between in chief two hop cones and a base vert.	(NOT REGISTERED 2026-10-27 LOI)	BASE:second	OR
 Ma�l�n Dubh Caorthann	202612Q	b	Per pale Or and gules, a rowan tree counterchanged, on a chief sable three crosses of Calatrava Or	(NOT REGISTERED 2026-08-10 LOI)	CHIEF	CRAC	PPALE	TREE-ROUNDED SHAPE
 Malie Foret	202701Q	d	(Fieldless) In pale a Bowen knot conjoined to a pheon inverted Or	(NOT REGISTERED 2026-10-10 LOI)	KNOT AND ROPE	NO	PHEON AND ARROWHEAD
 Malie Foret	202701Q	b	Chevronelly vert and argent, on a chief sable three Bowen knots Or	(NOT REGISTERED 2026-10-10 LOI)	CHIEF	FIELD DIV.-CHEVRONELLY	KNOT AND ROPE
@@ -423,7 +423,7 @@ Marie la taverniere	202701D	b	Argent, a three-footed pot between two tankards an
 Mariette de Bretagne	202702E	d	Quarterly azure and sable, a butterfly between five mullets one, two, and two argent and for augmentation the chief mullet replaced by a comet fesswise argent	(NOT REGISTERED 2026-11-30 LOI)	COMET	QLY	STAR
 Marius Aquila	202701G	b	Argent, a winged lion passant and on a chief sable three suns argent.	(NOT REGISTERED 2026-10-08 LOI)	AR	FIELD:argent	CAT	CHIEF	SUN	WING	WINGED OBJECT
 Marko Levkovich	202702H	b	Per chevron vert and argent, two music notes and a trumpet wiithin a bordure semy of sewing needles piercing the bordure all counterchanged	(NOT REGISTERED 2026-11-07 LOI)	BORDURE	MUSICAL INSTR-TRUMPET	NEEDLE	PC	WING
-Martin Malone	202702X	d	Per pale gules and sable, a chief per fess sable and argent, and for augmentation on a point pointed Or a star of Ansteorra within an orle sable.	(NOT REGISTERED 2026-11-30 LOI)	BASE	CHIEF	ORLE AND TRESSURE	PPALE
+Martin Malone	202702X	d	Per pale gules and sable, a chief per fess sable and argent, and for augmentation on a point pointed Or a star of Ansteorra within an orle sable.	(NOT REGISTERED 2026-11-30 LOI)	BASE:second	CHIEF	ORLE AND TRESSURE:second	PPALE
 Mary Burrell	202611N	b	Or, a brown bat proper	(NOT REGISTERED 2026-08-17 LOI)	BEAST-BAT	OR
 Mary Elizabeth of Riviere Constelle	202612M	b	Or, a natural sea-tortoise naiant to sinister chief vert, overall a bend gules	(NOT REGISTERED 2026-09-30 LOI)	BEND	OR
 Mary Odinsd�ttir	202612X	b	Per chevron inverted sable and azure in chief two hummingbirds hovering respectant Or	(NOT REGISTERED 2026-08-02 LOI)	PCI
@@ -433,7 +433,7 @@ Matheus Greenwall	202701N	b	Sable, on a bend embattled vert fimbriated three sna
 Mattea Locatelli	202701A	b	Purpure, in saltire two needles inverted Or and overall a polypus argent	(NOT REGISTERED 2026-10-31 LOI)	NEEDLE	PU	FIELD:purpure
 M�tza Uhlrich	202611K	b	Argent, a brown owl's head cabossed proper within a bordure engrailed vert	(NOT REGISTERED 2026-08-04 LOI)	AR	FIELD:argent	BIRD	BORDURE	HEAD
 Mave Jerricksdochter	202611N	b	Per saltire lozengy Or and vert and paly argent and azure, a chief per pale gules and checky sable and ermine	(NOT REGISTERED 2026-08-17 LOI)	CHIEF	PSALT
-Maxamilian Brudder	202701Q	d	(Fieldless) In pale on a mountain couped azure conjoined to a Chinese dragon contourny sable, two rapiers crossed in saltire Or	(NOT REGISTERED 2026-10-10 LOI)	BASE	DRAGON	MOUNTAIN	NO	SWORD
+Maxamilian Brudder	202701Q	d	(Fieldless) In pale on a mountain couped azure conjoined to a Chinese dragon contourny sable, two rapiers crossed in saltire Or	(NOT REGISTERED 2026-10-10 LOI)	DRAGON	MOUNTAIN	NO	SWORD
 Maxamilian Brudder	202701Q	b	Argent, on a fess embattled between three crows close sable, a crow displayed Or	(NOT REGISTERED 2026-10-10 LOI)	AR	FIELD:argent	FESS:1
 Meadhbh Ballach ingen Eochada	202702M	d	Bendy K�rsch and vert	(NOT REGISTERED 2026-11-30 LOI)	FIELD DIV.-BENDY
 Medb ingen Echuid	202611N	d	Per pale gules and sable, a triquetra argent.	(NOT REGISTERED 2026-08-15 LOI)	PPALE	TRIQUETRA
@@ -447,7 +447,7 @@ Micheline de Beresford	202612O	d	(Fieldless) A beaver sejant contourny proper at
 Mico de Tavernaria	202702w	b	Per chevron ploy� argent and purpure, two frogs combattant vert maintaining scythes purpure, and a threaded needle argent	(NOT REGISTERED 2026-11-29 LOI)	NEEDLE	PC	SICKLE AND SCYTHE
 Miles MacKeagan	202702E	b	Per chevron Or and azure, two musical notes sable and a fox's mask argent	(NOT REGISTERED 2026-11-30 LOI)	HEADDOG:affronty	LETTERS,RUNES AND SYMBOLS	MASK	PC
 Minion des Bougies	202701G	d	(Fieldless) A bear's head cabossed per pale vert and sable	(NOT REGISTERED 2026-10-08 LOI)	HEAD-BEAST,BEAR	HEAD	NO
-Miriel atte Wille	202702D	b	Gules, a trefoil issuant from a base, a chief trefly argent.	(NOT REGISTERED 2026-11-29 LOI)	BASE	CHIEF	FOIL-3	GU	FIELD:gules
+Miriel atte Wille	202702D	b	Gules, a trefoil issuant from a base, a chief trefly argent.	(NOT REGISTERED 2026-11-29 LOI)	BASE:second	CHIEF	FOIL-3	GU	FIELD:gules
 Miscin of Mere	202611K	b	Per chevron inverted Or and paly sable and argent, a chevron inverted ploy� gules	(NOT REGISTERED 2026-08-04 LOI)	CHEVRON*7	PCI
 Mja�veig Eyksd�ttir	202702C	b	Per pale vert and argent, three frogs tergiant counterchanged argent and sable	(NOT REGISTERED 2026-11-29 LOI)	PPALE
 Molda-Yngvildr	202702S	b	Argent, a hedgehog rampant its quills impaling grapes purpure, on a chief sable three books argent and a bordure purpure.	(NOT REGISTERED 2026-11-30 LOI)	AR	FIELD:argent	BEAST-HEDGEHOG	BOOK AND SCROLL	BORDURE	CHIEF
@@ -493,11 +493,11 @@ Pandulf of Carolingia	202701E	b	Vert, a musical note and on a chief argent three
 Paxino Voltera	202612M	b	Argent, a butterfly azure and in chief a roundel between an increscent and a decrescent sable, a bordure sable mullety argent	(NOT REGISTERED 2026-09-30 LOI)	AR	FIELD:argent	BORDURE	CRESCENT	ROUNDEL	STAR
 Pellinor of Shadowed Stars	202701M	b	Gules, a crawfish sable and a bordure Or	(NOT REGISTERED 2026-11-18 LOI)	BORDURE	FISH8OTHER	GU	FIELD:gules
 Peregrino Juliana Bird	202702M	d	Azure, a light-skinned brown-haired melusine proper between three escallops inverted Or	(NOT REGISTERED 2026-11-30 LOI)	AZ	FIELD:azure	ESCALLOP
-Peregrino Juliana Bird	202702M	d	Per pale nebuly argent and azure, a bird volant and a harp counterchanged, for augmentation on a point pointed Or a lyre within a crescent azure	(NOT REGISTERED 2026-11-30 LOI)	BASE	CRESCENT	HARP	PPALE
+Peregrino Juliana Bird	202702M	d	Per pale nebuly argent and azure, a bird volant and a harp counterchanged, for augmentation on a point pointed Or a lyre within a crescent azure	(NOT REGISTERED 2026-11-30 LOI)	BASE:second	CRESCENT	HARP	PPALE
 Pesach ben Yisreal	202701Q	d	(Fieldless) On a wooden bowl proper a hammer argent	(NOT REGISTERED 2026-10-10 LOI)	BIRD	HAMMER	NO
 Pesach ben Yisreal	202701Q	b	Azure, a pale doubly cotised interiors potent counter potent between two candles enflamed in candlesticks all argent	(NOT REGISTERED 2026-10-10 LOI)	AZ	FIELD:azure		CANDLESTICK	FIRE AND FLAME	PALE:1	PAVILION AND TENT
 Peter Darke	202701A	b	Or, a sheaf of arrows sable, on a chief azure two lozenges ploy� argent	(NOT REGISTERED 2026-10-31 LOI)	ARROW	CHIEF	LOZENGE	OR
-Pipa Sparkes	202702K	b	Vert, three plates one and two, a base argent	(NOT REGISTERED 2026-11-05 LOI)	BASE	ROUNDEL	VT	FIELD:vert
+Pipa Sparkes	202702K	b	Vert, three plates one and two, a base argent	(NOT REGISTERED 2026-11-05 LOI)	BASE:second	ROUNDEL	VT	FIELD:vert
 Pipa Sparkes	202612K	d	(Fieldless) Three pommes conjoined one and two	(NOT REGISTERED 2026-09-04 LOI)	NO
 Proinsias Mac Domhnaill	202611M	b	Per chevronny argent and vert, two grey wolves rampant addorsed proper	(NOT REGISTERED 2026-08-31 LOI)	
 Qarakhan Monchuq	202701A	d	Sable, a scimitar bendwise sinister between two shou symbols Or	(NOT REGISTERED 2026-10-31 LOI)	LETTERS,RUNES AND SYMBOLS	SA	FIELD:sable	SWORD
@@ -523,14 +523,14 @@ Roderick Watson	202701O	b	Per pale azure and vert, a dragon's head couped argent
 Roesia du Bois	202611N	b	Vert, on a lozenge ploy� argent between in chief two bezants each charged with a rose a hurst of trees proper	(NOT REGISTERED 2026-08-17 LOI)	LOZENGE	ROSE	ROUNDEL	TREE-ROUNDED SHAPE	TREES-MULTIPLE	VT	FIELD:vert
 R�kr Andvaka	202702E	d	(Fieldless) A dyptich sundial Or	(NOT REGISTERED 2026-11-30 LOI)	NO
 R�kr Andvaka	202702E	b	Sable, a diptych sundial Or	(NOT REGISTERED 2026-11-30 LOI)	SA	FIELD:sable
-Roland des Tournesol	202612W	b	Sable, a horse rampant argent maintaining in its mouth a rapier, in base a sunflower, within an orle, and a bordure Or.	(NOT REGISTERED 2026-07-30 LOI)	BEAST-HORSE	BORDURE	ORLE AND TRESSURE	SA	FIELD:sable	SWORD
+Roland des Tournesol	202612W	b	Sable, a horse rampant argent maintaining in its mouth a rapier, in base a sunflower, within an orle, and a bordure Or.	(NOT REGISTERED 2026-07-30 LOI)	BEAST-HORSE	BORDURE	ORLE AND TRESSURE:second	SA	FIELD:sable	SWORD
 Ronan mac Coluimb	202612W	b	Per bend sinister azure and gules, a death's head and a beard argent.	(NOT REGISTERED 2026-07-30 LOI)	HEAD	PB	PBS
 R�nan mac Odr�in	202702E	b	Per fess azure and vert, two seals sejant respectant argent	(NOT REGISTERED 2026-11-30 LOI)	BEAST-SEAL AND SEA LION	PFESS
 R�n�n R�riksson	202702S	b	Or, in pale a fox courant regardant sable and a crescent gules	(NOT REGISTERED 2026-11-30 LOI)	CRESCENT	DOG	OR
 Rose Atherton	202611N	d	Azure semy of crayfish argent, a lizard rampant maintaining a knife Or	(NOT REGISTERED 2026-08-15 LOI)	AZ	FIELD:azure	FISH8OTHER	LIZARD	SWORD
 Rowena O'Connor	202702R	b	Per pale gules and purpure, a tree blasted and eradicated Or, in chief a roundel argent	(NOT REGISTERED 2026-11-30 LOI)	PPALE	ROUNDEL	TREE-BLASTED	TREE-ROUNDED SHAPE
 Rowena Pykebusk	202702X	b	Or, a bear salient sable maintaining a pyke bush blasted and sable, on a chief sable three pyle bushes blasted Or	(NOT REGISTERED 2026-11-30 LOI)	BEAST-BEAR	CHIEF	OR	TREE-BLASTED
-Ruaidr� d�na mac Fintain	202701w	b	Sable, an angel within a serpent in annulo vorant its tail and a tressure argent	(NOT REGISTERED 2026-10-29 LOI)	ORLE AND TRESSURE	PEN	REPTILE-SNAKE	SA	FIELD:sable
+Ruaidr� d�na mac Fintain	202701w	b	Sable, an angel within a serpent in annulo vorant its tail and a tressure argent	(NOT REGISTERED 2026-10-29 LOI)	ORLE AND TRESSURE:second	PEN	REPTILE-SNAKE	SA	FIELD:sable
 Rufus Farrar	202702S	b	Argent, a ferret rampant gules maintaining a trumpet a bordure sable	(NOT REGISTERED 2026-11-30 LOI)	AR	FIELD:argent	BORDURE	MUSICAL INSTR-TRUMPET
 R�na Bragad�ttir	202701S	b	Or, an antlered fox rampant guardant proper between flaunches azure mullety Or	(NOT REGISTERED 2026-10-27 LOI)	FLAUNCH	INSECT-ANT	OR	STAR
 R�na Bragad�ttir	202701S	d	Argent, an antlered fox's head cabossed proper within a bordure nebuly per pale Or and azure	(NOT REGISTERED 2026-10-27 LOI)	AR	FIELD:argent	BORDURE	HEAD	INSECT-ANT
@@ -541,7 +541,7 @@ Rusted Woodlands, Shire of the	202612E	d	(Fieldless) On an oak leaf gules a chev
 Rusted Woodlands, Shire of the	202612E	d	(Fieldless) An oak leaf purpure	(NOT REGISTERED 2026-09-30 LOI)	LEAF	NO
 Rusted Woodlands, Shire of the	202612E	d	(Fieldless) On an oak leaf Or a chevron sable	(NOT REGISTERED 2026-09-30 LOI)	CHEVRON	LEAF	NO
 Rusted Woodlands, Shire of the	202612E	d	(Fieldless) On an oak leaf sable a sun Or	(NOT REGISTERED 2026-09-30 LOI)	LEAF	NO	SUN
-Sabine Anastasia Parrot de Bretange	202611E	b	Vert, a chevron enarched within and conjoined at the point to a chevron Or between a needle fesswise reversed and a pigeon contourny argent, the chevron charged with three roses sable	(NOT REGISTERED 2026-08-30 LOI)	BASE	CHEVRON	NEEDLE	ROSE	VT	FIELD:vert
+Sabine Anastasia Parrot de Bretange	202611E	b	Vert, a chevron enarched within and conjoined at the point to a chevron Or between a needle fesswise reversed and a pigeon contourny argent, the chevron charged with three roses sable	(NOT REGISTERED 2026-08-30 LOI)	CHEVRON	NEEDLE	ROSE	VT	FIELD:vert
 Sabine Quirini	202611R	b	Argent, on a bend indented between two rabbits courant gules, an artichoke Or	(NOT REGISTERED 2026-08-31 LOI)	AR	FIELD:argent	BEAST-RABBIT	BEND
 Sadb ingen U� F�el�in	202701m	b	Per fess engrailed barry engrailed azure and argent and azure, in base a domestic sea-cat Or tailed argent	(NOT REGISTERED 2026-10-04 LOI)		PFESS
 Sadb Ph�cach	202611K	b	Azure, a bend wavy sable fimbriated argent, overall a dandelion slipped and leaved Or	(NOT REGISTERED 2026-08-04 LOI)	AZ	FIELD:azure	BEND
@@ -563,7 +563,7 @@ Sefa Holtad�ttir	202701E	b	Per fess wavy azure and vert, on a demi-sun issuant
 Selene bint Yildiz	202702C	b	Per pale purpure and vert a bee Or, and in chief a crescent and a decrescent argent.	(NOT REGISTERED 2026-11-30 LOI)	CRESCENT	INSECT-BEE AND WASP	PPALE
 Ser�e Alem{s,}ah bint al-Ra'id	202702A	b	Azure, on a saltire argent between in pale a crescent and a mare passant Or two feathers in saltire azure.	(NOT REGISTERED 2026-11-30 LOI)	AZ	FIELD:azure	CRESCENT	FEATHER AND QUILL	SALTIRE
 Seth of Saint George	202702K	b	Or, a salamander rampant sable breathing flames within a bordure rayonny gules	(NOT REGISTERED 2026-12-22 LOI)	BORDURE	FIRE AND FLAME	OR
-Shay Ysgolhaig	202702M	b	Quarterly argent and sable, a sea-goat gules and an orle Or	(NOT REGISTERED 2026-11-30 LOI)	BEAST-GOAT AND SHEEP	ORLE AND TRESSURE	QLY
+Shay Ysgolhaig	202702M	b	Quarterly argent and sable, a sea-goat gules and an orle Or	(NOT REGISTERED 2026-11-30 LOI)	BEAST-GOAT AND SHEEP	ORLE AND TRESSURE:second	QLY
 Shea Verain Quinlyn	202702C	d	(Fieldless) A hurst per pale Or and sable.	(NOT REGISTERED 2026-11-30 LOI)	NO	TREES-MULTIPLE
 Siegfried van Gotem	202611Q	b	Gules, a dog rampant Or, its dexter arm and hand armored and maintaining a single-bladed bearded axe fesswise over the dog's head argent	(NOT REGISTERED 2026-08-12 LOI)	ARM	ARMOR	AXE	DOG	GU	FIELD:gules	HAND AND GAUNTLET	HEADDOG	HEAD
 Sigrid Northerne	202703Q	b	Argent, two arrows in saltire inverted and on a chief purpure three pawprints argent	(NOT REGISTERED 2026-12-15 LOI)	ARROW	AR	FIELD:argent	CHIEF	PAW PRINT
@@ -579,10 +579,10 @@ Skialda-�varr	202611X	b	Per saltire sable and gules, in pale two fishhooks in 
 Slaine O Hearne	202703G	b	Per saltire argent and Or, five rabbits courant in annulo purpure.	(NOT REGISTERED 2026-12-02 LOI)	BEAST-RABBIT	PSALT
 Slaine O Hearne	202703G	d	(Fieldless) An annulet of blackberry vine sable	(NOT REGISTERED 2026-12-02 LOI)	ANNULET	FRUIT-GRAPE AND BERRY	NO	PLANT-VINE
 Sofia Rares	202612O	b	Or, an oak tree eradicated, on a chief urdy vert three raccoons rampant argent	(NOT REGISTERED 2026-10-12 LOI)	CHIEF	OR	TREE-ROUNDED SHAPE
-S�lmundr jafnkollr inn trausti	202702w	b	Or, two ravens striking respectant in chief a sun sable eclipsed Or and a base rayonny sable	(NOT REGISTERED 2026-11-29 LOI)	BASE	BIRD	OR	SUN
+S�lmundr jafnkollr inn trausti	202702w	b	Or, two ravens striking respectant in chief a sun sable eclipsed Or and a base rayonny sable	(NOT REGISTERED 2026-11-29 LOI)	BASE:second	BIRD	OR	SUN
 Solomon Karamzin	202702C	d	Sable, a rainbow proper and in base the letters VI Or.	(NOT REGISTERED 2026-11-30 LOI)	LETTERS,RUNES AND SYMBOLS	RAINBOW	SA	FIELD:sable
 Solveig in rau�a refr	202701Q	d	(Fieldless) A fox rampant proper maintaining a drinking horn Or	(NOT REGISTERED 2026-10-10 LOI)	DOG	DRINKING HORN	MUSICAL INSTR-HORN AND TRUMPET	NO
-Stefan Lacusta	202611X	b	Sable, an eastern orthodox cross between two locusts rampant and a base enarched Or	(NOT REGISTERED 2026-08-31 LOI)	BASE	CRAC	SA	FIELD:sable
+Stefan Lacusta	202611X	b	Sable, an eastern orthodox cross between two locusts rampant and a base enarched Or	(NOT REGISTERED 2026-08-31 LOI)	BASE:second	CRAC	SA	FIELD:sable
 Steinbiorn Lange	202701Q	b	Argent, two Thor's hammers sable hafted of wood proper and an anvil sable within a bordure parted bordure-wise sable and azure inscribed with the Elder Futhark runes S I M P L E along the top argent	(NOT REGISTERED 2026-10-11 LOI)	ANVIL	AR	FIELD:argent	BORDURE	HAMMER	LETTERS,RUNES AND SYMBOLS
 Steppes, Barony of the	202702X	d	Per bend indented vert and sable, an oak tree fructed and eradicated Or.	(NOT REGISTERED 2026-11-30 LOI)	PB	TREE-ROUNDED SHAPE
 Stigandi Tyrfingsson	202611K	b	Per pall Or, azure, and gules, a triskelion of armored legs argent	(NOT REGISTERED 2026-08-04 LOI)	ARMOR	FIELD DIV.-PER PALL	LEG AND FOOT-BEAST	PALL	TRISKELION
@@ -608,12 +608,12 @@ Th�rey Kn�tir Th�rkelsd�ttir	202611N	d	Azure, a semy of estoiles Or	(NOT
 Th�rey Kn�tir Th�rkelsd�ttir	202611N	d	(Fieldless) A natural rainbow proper, in chief a mullet argent	(NOT REGISTERED 2026-08-17 LOI)	NO	RAINBOW	STAR
 Thorfinn Ásvaldsson	202702A	b	Per bend sinister rayonny argent and azure, a dragon rampant contourny azure flamed gules and a human skull argent	(NOT REGISTERED 2026-11-30 LOI)	DRAGON	FIRE AND FLAME	HUMAN FIGURE	PB	PBS
 Thorkell Berrillbani	202612n	b	Gules, an eagle rising maintaining a sheaf of wheat fesswise seeds to dexter and in chief a drinking horn fesswise reversed Or	(NOT REGISTERED 2026-09-30 LOI)	BIRD	DRINKING HORN	GU	FIELD:gules	MUSICAL INSTR-HORN AND TRUMPET	PLANT-WHEAT	SEED
-Thorstan Breakhip	202612X	b	Per pale argent and purpure, a linden tree within an orle counterchanged	(NOT REGISTERED 2026-09-30 LOI)	ORLE AND TRESSURE	PPALE	TREE-ROUNDED SHAPE
+Thorstan Breakhip	202612X	b	Per pale argent and purpure, a linden tree within an orle counterchanged	(NOT REGISTERED 2026-09-30 LOI)	ORLE AND TRESSURE:second	PPALE	TREE-ROUNDED SHAPE
 Thorunn Ivarsdottir	202611M	d	(Fieldless) a domestic cat couchant argent maintaining in its mouth a clew of yarn gules	(NOT REGISTERED 2026-08-31 LOI)		CAT	NO
 Thorunn the Twisted	202612M	b	Per pale argent and sable, in dexter a mullet of four points elongated to base azure, in base a crescent gules.	(NOT REGISTERED 2026-09-30 LOI)	CRESCENT	GATE AND DOOR	PPALE	STAR
 Tianna of Caer Mear	202702Q	b	Vert, a fess Or between a dog passant and an eagle argent	(NOT REGISTERED 2026-11-13 LOI)	BIRD	DOG	FESS:1	VT	FIELD:vert
 Tir R�gh, Principality of	202611N	d	(Fieldless) Upon a compass star azure a pen argent	(NOT REGISTERED 2026-08-17 LOI)	NO	PEN	STAR
-Tir Ysgithr, Barony of	202611A	d	(Fieldless) A winged boar sejant dexter forleg raised argent	(NOT REGISTERED 2026-08-31 LOI)	BEAST-BOAR	LEG AND FOOT-BEAST	NO	ORLE AND TRESSURE	WING	WINGED OBJECT
+Tir Ysgithr, Barony of	202611A	d	(Fieldless) A winged boar sejant dexter forleg raised argent	(NOT REGISTERED 2026-08-31 LOI)	BEAST-BOAR	LEG AND FOOT-BEAST	NO	WING	WINGED OBJECT
 Tir Ysgithr, Barony of	202611A	d	(Fieldless) A winged boar sejant dexter foreleg raised azure	(NOT REGISTERED 2026-08-31 LOI)	BEAST-BOAR	LEG AND FOOT-BEAST	NO	WING	WINGED OBJECT
 Tir Ysgithr, Barony of	202611A	d	(Fieldless) A winged boar sejant dexter foreleg raised counter-ermine	(NOT REGISTERED 2026-08-31 LOI)	BEAST-BOAR	LEG AND FOOT-BEAST	NO	WING	WINGED OBJECT
 Tir Ysgithr, Barony of	202611A	d	(Fieldless) A winged boar sejant dexter foreleg raised Or	(NOT REGISTERED 2026-08-31 LOI)	BEAST-BOAR	LEG AND FOOT-BEAST	NO	WING	WINGED OBJECT
@@ -621,7 +621,7 @@ Tir Ysgithr, Barony of	202611A	d	(Fieldless) A winged boar sejant dexter foreleg
 Tir Ysgithr, Barony of	202611A	d	(Fieldless) A winged boar sejant dexter foreleg raised vert	(NOT REGISTERED 2026-08-31 LOI)	BEAST-BOAR	LEG AND FOOT-BEAST	NO	WING	WINGED OBJECT
 Tita di Catania	202702S	b	Per fess engrailed argent and azure, in fess an oak tree sable between two pairs of scissors fesswise points to center and a flame issuant from base Or	(NOT REGISTERED 2026-11-30 LOI)	FIRE AND FLAME	PFESS	SCISSORS AND SHEARS	TREE-ROUNDED SHAPE
 Titus Salvius Grypus	202701A	b	Per bend sinister sable and gules, a griffin segreant Or maintaining on its dexter arm a hawk argent	(NOT REGISTERED 2026-10-31 LOI)	ARM	GRIFFIN	PB	PBS
-Torben Rikar�sson	202701A	b	Or, a ram clymant sable and a base checky sable and argent	(NOT REGISTERED 2026-10-31 LOI)	BASE	OR
+Torben Rikar�sson	202701A	b	Or, a ram clymant sable and a base checky sable and argent	(NOT REGISTERED 2026-10-31 LOI)	BASE:second	OR
 Torsten smi�r	202612A	b	Per chevron rayonny gules and Or, two algiz runes argent and an anvil sable	(NOT REGISTERED 2026-09-30 LOI)	ANVIL	LETTERS,RUNES AND SYMBOLS	PC
 T�sti �lfgeirsson	202702w	b	Purpure, a loaf of bread and issuant from base a flame Or	(NOT REGISTERED 2026-11-29 LOI)	FIRE AND FLAME	PU	FIELD:purpure
 Tove Eriksdottir Saumkona	202612w	b	Or chap� ploy� sable, between two foxes sejant respectant gules a heart enflamed	(NOT REGISTERED 2026-09-29 LOI)	FIRE AND FLAME	HEART	OR
@@ -635,7 +635,7 @@ Uilliam � Laochdha	202612W	b	Sable, a lymphad, in base 2 arrows in saltire, in
 Ulfr �urs	202611S	b	Ulfr �urs	(NOT REGISTERED 2026-08-31 LOI)	
 Ulrich Guotman	202611S	b	Per chevron azure and sable, a chevron rompu between two owls displayed and a wolf's head cabossed argent.	(NOT REGISTERED 2026-08-31 LOI)	BIRD	CHEVRON	HEADDOG	HEAD	PC
 Ulrich von Stra�burg	202701O	b	Per pale embattled sable and ermine, a coney coutourny sustaining a poleaxe contourny argent and a sword sable	(NOT REGISTERED 2026-10-30 LOI)	AXE	POLE-AXE	PPALE	SWORD
-Umm Sitt al-Sirr Fatimah al-Zahra' bint Rashid	202612W	d	(Fieldless) In pale a hand cooped close argent surmounted with a mantis rampant guardant vert, conjoined to a rainbow proper.	(NOT REGISTERED 2026-07-30 LOI)	BASE	HAND AND GAUNTLET	INSECT-MANTIS	NO	RAINBOW
+Umm Sitt al-Sirr Fatimah al-Zahra' bint Rashid	202612W	d	(Fieldless) In pale a hand cooped close argent surmounted with a mantis rampant guardant vert, conjoined to a rainbow proper.	(NOT REGISTERED 2026-07-30 LOI)	HAND AND GAUNTLET	INSECT-MANTIS	NO	RAINBOW
 Valbj{o,}rn H�kr	202701E	b	Gules, a pile inverted between two fish haurient embowed addorsed argent	(NOT REGISTERED 2026-10-31 LOI)	FISH8OTHER	GU	FIELD:gules	PILE*7
 Valka Ammudottir	202612K	b	Sable, a rainbow throughout proper between three mushrooms and a demi-sun issuant from base argent	(NOT REGISTERED 2026-09-04 LOI)	BEAST9DEMI	RAINBOW	SA	FIELD:sable	SUN
 Varinn V��fari	202612D	b	Per chevron throughout ploy� counter-ermine and azure, in base a wolf's head cabossed argent orbed or.	(NOT REGISTERED 2026-09-30 LOI)	HEADDOG	HEAD	PC
@@ -665,7 +665,7 @@ Wulfric Beornsson	202612W	d	(Fieldless) A turnip bendwise sinister gules leaved 
 Wulfric Isernheort	202703H	b	Quarterly sable and vert, four wyverns rampant argent	(NOT REGISTERED 2026-12-15 LOI)	DRAGON	QLY
 Wulfric Shadow Stryder	202701M	b	Vert, two arrows in saltire Or and overall a wolf courant to sinister argent	(NOT REGISTERED 2026-10-31 LOI)	ARROW	DOG	VT	FIELD:vert
 Wylet Fraysser	202702E	b	Azure, a sun in his splendor and on a chief enarched wavy Or three mullets of six points azure	(NOT REGISTERED 2026-11-30 LOI)	AZ	FIELD:azure	CHIEF	STAR	SUN
-Yamagata Tarou Tokimu'ne	202701m	b	Argent, a mountain issuant from a Japanese stream azure.	(NOT REGISTERED 2026-10-04 LOI)	AR	FIELD:argent	BASE	MOUNTAIN	STREAM
+Yamagata Tarou Tokimu'ne	202701m	b	Argent, a mountain issuant from a Japanese stream azure.	(NOT REGISTERED 2026-10-04 LOI)	AR	FIELD:argent	MOUNTAIN	STREAM
 Yin Yun	202611N	b	Purpure a monster composed of the head and wings of an owl displayed and the torso and hind legs of a bear statant argent	(NOT REGISTERED 2026-08-15 LOI)	BEAST-BEAR	BIRD	HEAD	LEG AND FOOT-BEAST	PU	FIELD:purpure	WING	WINGS
 Ynes Cabeza de Vaca	202702N	b	Per bend sinister sable and purpure, on a saltire argent two rapiers inverted in saltire sable	(NOT REGISTERED 2026-11-09 LOI)	PB	PBS	SALTIRE	SWORD
 Yngvarr the Lucky	202612w	b	Argent, a domestic cat rampant maintaining in both forepaws a glaive sable, on a chief azure a comet argent	(NOT REGISTERED 2026-09-29 LOI)	AR	FIELD:argent		CAT	CHIEF	COMET
